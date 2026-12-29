@@ -17,6 +17,21 @@ function domains(lines) {
   return [...names];
 }
 
+// A destination is not trusted on its own. Redirects must match another explicit pair.
+export function popupPairs(lines) {
+  const pairs = new Set();
+  if (!Array.isArray(lines)) return pairs;
+  for (const line of lines) {
+    if (typeof line !== 'string') continue;
+    const parts = line.split('>');
+    if (parts.length !== 2) continue;
+    const [from, to] = parts.map(part => domains([part.trim()])[0]);
+    if (from && to) pairs.add(from + '>' + to);
+    if (pairs.size === 500) break;
+  }
+  return pairs;
+}
+
 export function personalRules({ on, options }) {
   if (!on) return [];
   const requestDomains = domains(options.blockEmbedded ?? []);

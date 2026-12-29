@@ -1,4 +1,4 @@
-// Closes tabs that a page opened for an address the lists call an ad pop-up. Nothing runs in any page for it.
+// Closes tabs that a page opened for an address the lists call an ad pop-up. Only inspect opener links on a match.
 import { current, isOff } from './state.js';
 import { isPopupAd, prepare } from './popup-match.js';
 
@@ -18,27 +18,36 @@ async function check(tabId, url) {
   const tab = opened.get(tabId);
   if (!tab) return;
   if (Date.now() > tab.until) { opened.delete(tabId); return; }
-  const { on, off, options } = await current();
+  const navigation = ++tab.sequence;
+  if (!/^https?:\/\//i.test(url) || !URL.canParse(url)) return;
+  const settings = await current();
+  const { on, off, options, keepOpen } = settings;
   if (!on || options.popups === false) return;
+  if (keepOpen.size && keepOpen.has(tab.from + '>' + new URL(url).hostname.replace(/\.$/, ''))) return;
   const gates = ['base', ...['ads', 'trackers', 'badware'].filter((k) => options[k] !== false)];
   if (isOff(off, url) || !isPopupAd(await load(), gates, url, tab.from)) return;
   if ((await (tab.links ??= wantedLinks(tab.source))).includes(url)) return;
+  // A newer navigation or a changed exception can supersede a slow match.
+  if (await current() !== settings || opened.get(tabId) !== tab || tab.sequence !== navigation || Date.now() > tab.until) return;
   opened.delete(tabId);
   await chrome.tabs.remove(tabId).catch(() => {});
 }
 
 chrome.webNavigation.onCreatedNavigationTarget.addListener(async ({ sourceTabId, sourceFrameId, tabId, url }) => {
-  const { off } = await current();
+  const { on, options, off } = await current();
+  if (!on || options.popups === false) return;
   // The page the person sees is the opener, also when one of its frames did it.
   const top = await chrome.webNavigation.getFrame({ tabId: sourceTabId, frameId: 0 }).catch(() => null);
   let from;
   try { from = new URL(top.url).hostname.replace(/\.$/, ''); } catch { return; }
   if (!from || isOff(off, top.url)) return;
-  opened.set(tabId, { from, source: { tabId: sourceTabId, frameIds: [sourceFrameId] }, until: Date.now() + WATCH });
+  const tab = { from, source: { tabId: sourceTabId, frameIds: [sourceFrameId] }, until: Date.now() + WATCH, sequence: 0 };
+  opened.set(tabId, tab);
   await check(tabId, url);
   // Its navigation may have started, or finished, meanwhile.
-  const now = opened.has(tabId) && await chrome.webNavigation.getFrame({ tabId, frameId: 0 }).catch(() => null);
-  if (now?.url) await check(tabId, now.url);
+  if (tab.sequence !== 1 || !opened.has(tabId)) return;
+  const now = await chrome.webNavigation.getFrame({ tabId, frameId: 0 }).catch(() => null);
+  if (now?.url && tab.sequence === 1) await check(tabId, now.url);
 });
 const web = { url: [{ schemes: ['http', 'https'] }] };
 const main = ({ tabId, frameId, url }) => { if (!frameId && opened.has(tabId)) check(tabId, url); };

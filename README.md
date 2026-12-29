@@ -3,6 +3,7 @@
 # Ad & Tracker Blocker
 
 Blocks ads, trackers, ad pop-ups and malware sites, hides leftover ad boxes and strips tracking codes. Uses the uBlock Origin lists.
+Use the popup settings to keep pop-ups open for a specific opener and destination. Remove the exception to resume blocking.
 
 
 A Manifest V3 extension for Microsoft Edge, Chrome and other Chromium browsers. Plain JavaScript, nothing loaded from the network at run time as code, no analytics.

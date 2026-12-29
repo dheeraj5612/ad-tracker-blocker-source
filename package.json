@@ -1,6 +1,6 @@
 {
   "name": "ad-tracker-blocker",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Blocks ads, trackers, ad pop-ups and malware sites, hides leftover ad boxes and strips tracking codes. Uses the uBlock Origin lists.",
   "license": "GPL-3.0-only",
   "private": true,

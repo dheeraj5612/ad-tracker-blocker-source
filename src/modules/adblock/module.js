@@ -13,6 +13,7 @@ export default {
     { key: 'ads', type: 'bool', label: 'Block ads', default: true },
     { key: 'trackers', type: 'bool', label: 'Block trackers', default: true },
     { key: 'popups', type: 'bool', label: 'Close ad pop-ups', default: true },
+    { key: 'popupPairs', type: 'list', label: 'Keep pop-ups open for exact host pairs, one per line: portal.example > login.example (max 500). Network rules still apply.', default: [] },
     { key: 'badware', type: 'bool', label: 'Block sites known for malware and scams', default: true },
     { key: 'cosmetic', type: 'bool', label: 'Hide leftover ad boxes', default: true },
     { key: 'params', type: 'bool', label: 'Strip tracking parameters from addresses', default: true },
