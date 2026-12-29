@@ -6,6 +6,7 @@ import {
   compilePopup, NOOP_JS, PRIORITY, STANDINS,
 } from '../scripts/adblock-compiler.mjs';
 import { cosmeticFor, keysFor, hostCache } from '../src/modules/adblock/lookup.js';
+import { personalRules } from '../src/modules/adblock/personal.js';
 import { isPopupAd, prepare } from '../src/modules/adblock/popup-match.js';
 import { covering, remember } from '../src/modules/adblock/scriptlet-hosts.js';
 import { addCosmetic, buildScriptlets, parseExtended, unsafeStyle, withoutCovered } from '../scripts/ubo-extended.mjs';
@@ -348,4 +349,27 @@ test('cosmetic prewarming reuses only bounded host results', () => {
   get('c');
   assert.notEqual(get('b'),b);
   assert.notEqual(get('big'),get('big'));
+});
+
+test('personal rules separate third-party destinations from quiet initiators and clear independently', () => {
+  const options = { blockEmbedded: ['Bücher.example.', 'xn--bcher-kva.example'], quietSites: ['news.example'] };
+  const rules = () => personalRules({ on: true, options });
+  const [destination, quiet] = rules();
+  assert.deepEqual(destination.condition, { domainType: 'thirdParty', requestDomains: ['xn--bcher-kva.example'], excludedResourceTypes: ['main_frame'] });
+  assert.deepEqual(quiet.condition, { domainType: 'thirdParty', initiatorDomains: ['news.example'], resourceTypes: ['script', 'sub_frame', 'ping'] });
+  assert.equal(destination.action.type, 'block');
+  assert.ok(destination.priority > PRIORITY.importantRedirect && destination.priority < 1e6);
+  assert.deepEqual(personalRules({ on: false, options }), []);
+  options.blockEmbedded = [];
+  assert.deepEqual(rules(), [quiet]);
+  options.quietSites = [];
+  assert.deepEqual(rules(), []);
+});
+
+test('reject ambiguous personal filters without broadening them and bound the list', () => {
+  const blockEmbedded = [null, 'localhost', '127.1', '*.example', 'bad..example', 'bad.example/path', 'user@bad.example', 'bad.example:80', 'https://bad.example'];
+  const rules = () => personalRules({ on: true, options: { blockEmbedded } });
+  assert.deepEqual(rules(), []);
+  blockEmbedded.push(...Array.from({ length: 501 }, (_, i) => 'host' + i + '.example'));
+  assert.deepEqual(rules()[0].condition.requestDomains, blockEmbedded.slice(-501, -1));
 });

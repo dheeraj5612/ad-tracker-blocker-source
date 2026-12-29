@@ -1,3 +1,4 @@
+import { PERSONAL_BASE } from './personal.js';
 import hosts from './hosts.json' with { type: 'json' };
 
 const WEB = ['http://*/*', 'https://*/*'];
@@ -18,7 +19,10 @@ export default {
     { key: 'scriptlets', type: 'bool', label: 'Neutralise ad scripts on sites that need it', default: true },
     // Off by default: any header rule makes every request slower (docs/agent-notes.md).
     { key: 'gpc', type: 'bool', label: 'Send Global Privacy Control (makes pages a little slower)', default: false },
+    { key: 'blockEmbedded', type: 'list', label: 'Block third-party requests to these domains, not direct visits (one domain per line, includes subdomains, max 500)', default: [] },
+    { key: 'quietSites', type: 'list', label: 'Quiet sites: block third-party scripts, frames and pings requested by these domains (one per line, includes subdomains, max 500)', default: [] },
   ],
+  ruleBase: PERSONAL_BASE,
   rulesets: [
     ruleset('easylist', 'ads'), ruleset('ublock-filters', 'ads'), ruleset('ublock-quick-fixes', 'ads'), ruleset('ublock-lite', 'ads'),
     ruleset('easyprivacy', 'trackers'), ruleset('ublock-privacy', 'trackers'),

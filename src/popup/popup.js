@@ -129,6 +129,29 @@ function bool(o) {
   return parts;
 }
 
+// Index static labels once, never the user's saved values. The query and
+// changed-only view are discarded with this popup.
+function searchable(options, rows) {
+  const query = el('input', { type: 'search', placeholder: 'Find a setting', ariaLabel: 'Find a setting', autocomplete: 'off' });
+  const changed = el('input', { type: 'checkbox' });
+  const count = el('p', { role: 'status', className: 'dim' });
+  const labels = options.map(o => [o.label, ...o.choices ?? []].join(' ').toLowerCase());
+  const filter = () => {
+    const terms = query.value.trim().toLowerCase().split(/\s+/);
+    let shown = 0;
+    options.forEach((o, i) => {
+      const same = !changed.checked ? false : o.type === 'list'
+        ? JSON.stringify(opts[o.key]) === JSON.stringify(o.default) : opts[o.key] === o.default;
+      rows[i].hidden = same || !terms.every(t => labels[i].includes(t));
+      if (!rows[i].hidden) shown++;
+    });
+    count.textContent = shown === rows.length ? '' : shown ? shown + ' of ' + rows.length + ' settings' : 'No matching settings';
+  };
+  query.oninput = changed.onchange = filter;
+  renders.push(filter);
+  return el('div', {}, el('div', { className: 'find' }, query, el('label', {}, changed, 'Changed')), count);
+}
+
 function build() {
   document.title = $('name').textContent = m.name;
   $('desc').textContent = m.description;
@@ -141,7 +164,9 @@ function build() {
   });
   $('excluded').append(exclusions);
   renders.push(() => { $('excluded').hidden = exclusions.hidden; });
-  $('opts').append(...(m.options ?? []).map(field));
+  const rows = (m.options ?? []).map(field);
+  if (rows.length >= 8) $('opts').append(searchable(m.options, rows));
+  $('opts').append(...rows);
   $('opts').hidden = !m.options?.length;
   $('cmds').hidden = !m.commands?.length;
   for (const c of m.commands ?? []) {

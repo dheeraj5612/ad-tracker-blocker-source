@@ -1,3 +1,5 @@
+import { setRules } from '../../core/api.js';
+import { PERSONAL_BASE, personalRules } from './personal.js';
 // Site-specific cosmetic filters live here, so that a page only ever receives its own host's selectors.
 import { hostCache } from './lookup.js';
 import './popups.js';
@@ -44,7 +46,9 @@ export default {
   // The core has just unregistered every content script, so the scriptlets are registered again.
   onSync: async ({ on, options }) => {
     if (!on || options.cosmetic === false) data = undefined;
-    await register();
+    // Finish both cleanups before the next settings sync, even if one fails.
+    const results = await Promise.allSettled([register(), setRules(PERSONAL_BASE, personalRules({ on, options }))]);
+    for (const result of results) if (result.status === 'rejected') throw result.reason;
     // Written to disk by earlier versions.
     await chrome.storage.local.remove('adblock:scriptlet-hosts');
   },

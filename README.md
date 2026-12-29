@@ -30,6 +30,8 @@ In the toolbar popup, which also has a switch for the whole extension and one pe
 | Strip tracking parameters from addresses | on |
 | Neutralise ad scripts on sites that need it | on |
 | Send Global Privacy Control (makes pages a little slower) | off |
+| Block third-party requests to these domains, not direct visits (one domain per line, includes subdomains, max 500) | empty |
+| Quiet sites: block third-party scripts, frames and pings requested by these domains (one per line, includes subdomains, max 500) | empty |
 
 ## Access it asks for
 
