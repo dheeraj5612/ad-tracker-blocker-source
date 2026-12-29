@@ -1,0 +1,814 @@
+{
+  "built": "2026-12-27",
+  "versions": {
+    "easylist": "202612272353",
+    "easyprivacy": "202612272346",
+    "ublock-filters": null,
+    "ublock-privacy": null,
+    "ublock-unbreak": null,
+    "ublock-quick-fixes": null,
+    "ublock-lite": null,
+    "badware": null
+  },
+  "rules": {
+    "easylist": 3926,
+    "easyprivacy": 9416,
+    "ublock-filters": 3700,
+    "ublock-privacy": 862,
+    "ublock-unbreak": 1253,
+    "ublock-quick-fixes": 49,
+    "ublock-lite": 21,
+    "badware": 1307,
+    "params": 87,
+    "total": 20621,
+    "regex": 281
+  },
+  "cosmetic": {
+    "generic": 12973,
+    "genericWithExceptions": 322,
+    "genericDroppedAsSlow": 613,
+    "siteSelectors": 16461,
+    "sites": 12326,
+    "genericExcludedHosts": 3995,
+    "partialExcludedHosts": 598
+  },
+  "scriptlets": {
+    "used": 10227,
+    "noHost": 1,
+    "onlyUnmatchableHosts": 59,
+    "youtube": 38,
+    "exceptions": 38,
+    "refused": {
+      "Can't find": 5
+    },
+    "hosts": {
+      "ISOLATED": 12937,
+      "MAIN": 13301
+    },
+    "bytes": {
+      "isolated": 454481,
+      "main": 559469
+    }
+  },
+  "popups": {
+    "ads": {
+      "block": 2942,
+      "allow": 47
+    },
+    "trackers": {
+      "block": 0,
+      "allow": 2
+    },
+    "base": {
+      "block": 0,
+      "allow": 19
+    },
+    "badware": {
+      "block": 1222,
+      "allow": 0
+    }
+  },
+  "standins": [
+    "1x1.gif",
+    "2x2.png",
+    "32x32.png",
+    "3x2.png",
+    "adthrive_abd.js",
+    "amazon_ads.js",
+    "amazon_apstag.js",
+    "chartbeat.js",
+    "doubleclick_instream_ad_status.js",
+    "empty",
+    "fingerprint2.js",
+    "fingerprint3.js",
+    "google-analytics_analytics.js",
+    "google-analytics_cx_api.js",
+    "google-analytics_ga.js",
+    "google-ima.js",
+    "googlesyndication_adsbygoogle.js",
+    "googletagservices_gpt.js",
+    "hd-main.js",
+    "nitropay_ads.js",
+    "nobab2.js",
+    "nofab.js",
+    "noop-0.1s.mp3",
+    "noop-1s.mp4",
+    "noop-vast2.xml",
+    "noop-vast3.xml",
+    "noop-vmap1.xml",
+    "noop.css",
+    "noop.html",
+    "noop.js",
+    "noop.json",
+    "noop.txt",
+    "outbrain-widget.js",
+    "popads.js",
+    "prebid-ads.js",
+    "scorecardresearch_beacon.js",
+    "sensors-analytics.js"
+  ],
+  "styleAndProcedural": {
+    "style": 729,
+    "procedural": 957,
+    "generic": 1,
+    "exceptions": 2,
+    "rejected": {
+      "uBlock parser rejects": 58
+    }
+  },
+  "rejectedByChromium": {
+    "easylist": [
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/s3\\.*\\.amazonaws\\.com\\/[a-f0-9]{45,}\\/[a-f,0-9]{8,10}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/.*\\.(club|bid|biz|xyz|site|pro|info|online|icu|monster|buzz|website|biz|re|casa|top|one|space|network|live|systems|ml|world|life|co)\\/.*"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "(https?:\\/\\/)\\w{30,}\\.me\\/\\w{30,}\\."
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/.*\\.(club|news|live|online|store|tech|guru|cloud|bid|xyz|site|pro|info|online|icu|monster|buzz|fun|website|photos|re|casa|top|today|space|network|live|work|systems|ml|world|life)\\/.*"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/.*\\/[a-z0-9A-Z_]{2,15}\\.(php|jx|jsx|1ph|jsf|jz|jsm|j$)"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "(https?:\\/\\/)104\\.154\\..{100,}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "(https?:\\/\\/)104\\.197\\..{100,}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "(https?:\\/\\/)104\\.198\\..{100,}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "(https?:\\/\\/)130\\.211\\..{100,}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "(https?:\\/\\/)142\\.91\\.159\\..{100,}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "(https?:\\/\\/)213\\.32\\.115\\..{100,}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "(https?:\\/\\/)216\\.21\\..{100,}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "(https?:\\/\\/)217\\.182\\.11\\..{100,}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "(https?:\\/\\/)51\\.195\\.31\\..{100,}"
+      }
+    ],
+    "easyprivacy": [
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/cdn\\.jsdelivr\\.net\\/npm\\/[-a-z_]{4,22}@latest\\/dist\\/script\\.min\\.js$"
+      }
+    ],
+    "ublock-filters": [
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "\\/aot-content\\/modules\\/[^\\.]{40,}\\.js\\b"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "\\/img\\/(?!new).+\\.gif"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "nyaa\\.land\\/static\\/[a-z0-9]{32}\\.jpg$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https:\\/\\/pahe\\.ink\\/(?![^?#]*\\.m?js(?:[?#]|$))[^?#]+$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https:\\/\\/pahe\\.ink\\/(?!cdn-cgi\\/|wp-content\\/(?:plugins\\/(?:content-views-query-and-display-post-page\\/public\\/assets\\/js\\/cv|pt-content-views-pro\\/public\\/assets\\/js\\/cvpro|hcaptcha-for-forms-and-more\\/assets\\/js\\/apps\\/hcaptcha)(?:\\.min)?\\.js(?:\\?|$)|themes\\/sahifa\\/js\\/(?:html5|ilightbox\\.packed|selectivizr-min|tabs\\.min|tie-scripts)\\.js)|wp-includes\\/js\\/(?:jquery\\/jquery(?:-migrate)?|comment-reply|wp-emoji-release|dist\\/(?:hooks|i18n))(?:\\.min)?\\.js)"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "will-mixen\\.de\\/wp-content\\/cache\\/min\\/1\\/[a-z0-9]{3,6}\\/[a-z0-9]{3,6}\\/[a-z0-9]{3,6}\\/.+\\.js\\?ver="
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "\\.liveonlinesports\\.net/[a-z0-9]{35}\\.js$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z]+\\.[a-z]+\\/embed\\/[a-f0-9]{32}\\.js\\?_=\\d+$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "\\/[A-Z]{1,2}\\/[-0-9a-z]{5,}\\.com\\/(?:[0-9a-f]{2}\\/){3}[0-9a-f]{32}\\.js$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.org\\/(?=[\\/a-zA-Z]*[+0-9])(?=[+\\/0-9a-z]*[A-Z])[+\\/0-9a-zA-Z]{140,400}$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.org\\/(?=[\\/a-zA-Z]*[+0-9])(?=[+\\/0-9a-z]*[A-Z])[+\\/0-9a-zA-Z]{400,1000}$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.com?\\/(?=[0-9a-zA-Z]*%)(?=[%a-zA-Z]*\\d)(?=[%0-9a-z]*[A-Z])[%0-9a-zA-Z]{170,}$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.co\\/(?=[\\/a-zA-Z]*[+0-9])(?=[+\\/0-9a-z]*[A-Z])[+\\/0-9a-zA-Z]{140,400}$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.com\\/(?=[\\/a-zA-Z]*[+0-9])(?=[+\\/0-9a-z]*[A-Z])[+\\/0-9a-zA-Z]{140,400}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[-a-z]{6,}\\.(?:com?|info|pro|xyz)\\/[a-d][-.\\/A-Z_a-z][DHWXm][-.\\/A-Z_a-z][59FVZ][-.\\/A-Z_a-z][6swyz][-.\\/A-Z_a-z][-\\/0-9A-Z_a-z][-.\\/_A-Za-z][-\\/0-9A-Z_a-z]{22,162}(?:$|\\?)"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/www\\.[a-z]{8,16}\\.com\\/(?:[A-Za-z]+\\/)*(?:[_0-9A-Za-z]{1,20}[-.])*[_0-9A-Za-z]{1,20}\\.js$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https:\\/\\/(?:[0-9a-z]+\\.){1,2}cfd\\/[a-z](?=[a-z]*[0-9A-Z])[0-9A-Za-z]{10,27}\\/(?:\\d{6}|[A-Za-z]{5})$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https:\\/\\/(?:[0-9a-z]+\\.){1,2}rest\\/[a-z](?=[a-z]*[0-9A-Z])[0-9A-Za-z]{10,27}\\/(?:\\d{6}|[A-Za-z]{5})$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[0-9a-z]{8,}\\.[a-z0-9]{7,}\\.[a-z]{4,}\\/[0-9a-f]{32}\\/a4\\/[0-9a-f]{13}\\.js$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[0-9a-z]{8,}\\.[a-z0-9]{7,}\\.[a-z]{4,}\\/[0-9a-f]{32}\\/b4\\/[0-9a-f]{13}\\.js$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https:\\/\\/[a-z]{7}\\.com\\/sub\\/(?=[a-z]{0,9}[0-9A-Z])[0-9A-Za-z]{10}$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/(?:[a-z]{2}\\.)?[a-z]{7,14}\\.shop\\/[a-z](?=[a-z]*[0-9A-Z])[0-9A-Za-z]{10,16}\\/[A-Za-z]{4,5}(?:[&?]param_\\d=\\d+)*$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/(?:q\\.)?[0-9a-z]{4,8}\\.xyz\\/(?=[a-z]*[0-9A-Z])[0-9a-zA-Z]{5,8}\\.js$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[0-9a-f]{50,}\\.s3\\.amazonaws\\.com\\/[0-9a-f]{10}$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/[0-9a-z]{4,8}\\.fun\\/(?=[a-z]*[0-9A-Z])[0-9a-zA-Z]{5,8}\\.js$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/[0-9a-z]{4,8}\\.lol\\/(?=[a-z]*[0-9A-Z])[0-9a-zA-Z]{5,8}\\.js$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/[0-9a-z]{4,8}\\.name\\/(?=[a-z]*[0-9A-Z])[0-9a-zA-Z]{5,8}\\.js$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/[0-9a-z]{4,8}\\.pro\\/(?=[a-z]*[0-9A-Z])[0-9a-zA-Z]{5,8}\\.js$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.buzz\\/[+\\/0-9a-zA-Z]{140,400}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.buzz\\/[+\\/0-9a-zA-Z]{400,1000}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.info\\/[+\\/0-9a-zA-Z]{140,400}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.info\\/[+\\/0-9a-zA-Z]{400,1000}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.lol\\/[+\\/0-9a-zA-Z]{140,400}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.lol\\/[+\\/0-9a-zA-Z]{400,1000}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.one\\/[+\\/0-9a-zA-Z]{140,400}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.one\\/[+\\/0-9a-zA-Z]{400,1000}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.xyz\\/[+\\/0-9a-zA-Z]{140,400}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z-]{7,}\\.xyz\\/[+\\/0-9a-zA-Z]{400,1000}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.club\\/[%0-9a-zA-Z]{170,}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.fun\\/[%0-9a-zA-Z]{170,}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.hair\\/[%0-9a-zA-Z]{170,}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.info\\/[%0-9a-zA-Z]{170,}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.top(\\/(?:\\d{1,5}|0NaN|articles?|browse|index|movie|news|pages?|static|view|web|wiki)){1,4}(?:\\.html|\\/)$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.top\\/(?!api|available|team)[a-z]{4,}\\.json$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.top\\/[-a-z]{4,}\\.css\\?aHR0c[\\/0-9a-zA-Z]{33,}=?=?$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.top\\/[a-z]{4,}\\.png\\?aHR0c[\\/0-9a-zA-Z]{33,}=?=?$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.work\\/[%0-9a-zA-Z]{170,}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.xyz(\\/(?:\\d{1,5}|0NaN|articles?|browse|index|movie|news|pages?|static|view|web|wiki)){1,4}(?:\\.html|\\/)$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.xyz\\/(?!api|available|team)[a-z]{4,}\\.json$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.xyz\\/[%0-9a-zA-Z]{170,}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.xyz\\/[-a-z]{4,}\\.css\\?aHR0c[\\/0-9a-zA-Z]{33,}=?=?$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{8,15}\\.xyz\\/[a-z]{4,}\\.png\\?aHR0c[\\/0-9a-zA-Z]{33,}=?=?$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/s3\\.us-east-1\\.amazonaws\\.com\\/[0-9a-f]{50,}\\/[0-9a-f]{10}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/(?:cdn77\\.)?aj\\d{4}\\.bid\\/[-_0-9A-Za-z]{80,}\\?"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[0-9a-z]{3,15}\\.biz\\/\\?[a-z]e=[0-9a-z]{22,26}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[-a-z]{6,}\\.(?:com?|info|pro|xyz)\\/[a-d][-.\\/A-Z_a-z][DHWXm][-.\\/A-Z_a-z][59FVZ][-.\\/A-Z_a-z][6swyz][-.\\/A-Z_a-z][-\\/0-9A-Z_a-z][-.\\/A-Z_a-z][-\\/0-9A-Z_a-z]{22,162}(?:$|\\?)"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[-0-9a-z]{5,15}\\.(?:com|net)\\/400\\/\\d{7,8}(?:\\?v=\\d+)?$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[-0-9a-z]{5,15}\\.(?:com|net)\\/401\\/\\d{7,8}(?:\\?v=\\d+)?$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[0-9a-f]{10}\\.[0-9a-f]{10}\\.com\\/[0-9a-f]{32}\\.js$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[0-9a-f]{10}\\.[0-9a-f]{10}\\.com\\/[0-9a-f]{32}\\/\\d{6}\\b"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/(?:[a-z]{2}\\.)?[0-9a-z]{7,16}\\.com\\/[a-z](?=[a-z]{0,25}[0-9A-Z])[0-9a-zA-Z]{3,26}\\/\\d{3,6}(?:[?&][_a-z0-9]+=[-0-9a-zA-Z]+)*$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/(?:[a-z]{2}|[a-z]{5,7})?\\.?[a-z]{7,14}\\.com\\/[a-z](?=[a-z]*[0-9A-Z])[0-9A-Za-z]{10,16}\\/[A-Za-z]{4,5}(?:\\?|$)"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/(?:cdn77\\.)?aj[0-9a-z]{2}\\d{2}\\.online\\/[-_0-9A-Za-z]{70,}$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/(?:[a-z]{2}\\.)?[0-9a-z]{7,16}\\.website\\/[a-z](?=[a-z]{0,25}[0-9A-Z])[0-9a-zA-Z]{3,26}\\/\\d{3,6}(?:[?&][_a-z0-9]+=[-0-9a-zA-Z]+)*$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/[-a-z]{5,13}\\.[a-z]{3,6}\\/[0-9a-h]{1,17}\\?[0-9a-zA-Z]{1,22}=[%0-9a-zA-Z]{200,1300}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z0-9-]{7,}\\.[a-z]{3,6}\\/(?:load|register)\\/(?:movie|show|episode)\\/[0-9]+(?:\\/[0-9]{1,2}){0,2}\\/?\\?[a-z]+=[a-zA-Z0-9%&]+(?:&[a-z]+=[0-9a-z]+)?$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "\\/[a-z]{4,}\\/(?!holly7|siksik7)[0-9a-z]{3,}\\d\\.\\d{1,2}\\.\\d{1,2}\\.[0-9a-f]{32}\\.js$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "\\bgamatotv\\.info\\/[a-z0-9]{32}\\.js\\b"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "\\/[0-9a-z]{8,10}\\?shu=[0-9a-z]{150,}"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/a\\.[-0-9a-z]{4,21}\\.[a-z]{2,5}\\/(?=[a-z]*[0-9A-Z])[0-9a-zA-Z]{5,8}\\.js$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/ar\\.[-0-9a-z]{4,21}\\.[a-z]{2,5}\\/(?=[a-z]*[0-9A-Z])[0-9a-zA-Z]{5,8}\\.js$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/asg\\.[-0-9a-z]{4,21}\\.[a-z]{2,5}\\/(?=[a-z]*[0-9A-Z])[0-9a-zA-Z]{5,8}\\.js$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/dl\\.[0-9a-z]{6,12}\\.[a-z]{3,4}\\/(?=[a-z]*[0-9A-Z])[0-9a-zA-Z]{5,8}\\.js$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/emsi\\.[-0-9a-z]{4,21}\\.[a-z]{2,5}\\/(?=[a-z]*[0-9A-Z])[0-9a-zA-Z]{5,8}\\.js$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/oi\\.[0-9a-z]{6,12}\\.[a-z]{3,4}\\/(?=[a-z]*[0-9A-Z])[0-9a-zA-Z]{5,8}\\.js$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/pre\\.[0-9a-z]{6,12}\\.[a-z]{3,4}\\/(?=[a-z]*[0-9A-Z])[0-9a-zA-Z]{5,8}\\.js$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z]{8}\\.(?:cfd|pro|xyz)\\/\\?params=aD[01][a-zA-Z0-9]{43}Z1c2VyPT[a-zA-Z0-9]{40}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[-0-9a-z]{5,}\\.com\\/[0-9a-z]{8,10}\\?key=[0-9a-f]{32}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[-a-z]{6,}\\.com\\/b[\\/A-Z_a-z]3[.A-Za-z]V[.\\/A-Z_a-z]0[.\\/A-Z_a-z]P[.A-Za-z]3[-\\/0-9A-Z_a-z]{59}$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https?:\\/\\/(?:[a-z]{2}|[a-z]{5,7})?\\.?[0-9a-z]{5,16}\\.[a-z]{3,7}\\/[a-z](?=[a-z]{0,25}[0-9A-Z])[0-9a-zA-Z]{3,26}\\/\\d{3,6}(?:[?&][_a-z0-9]+=[-0-9a-zA-Z]+)*$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/(?:www\\.|[0-9a-z]{7,10}\\.)?[-0-9a-z]{5,}\\.(?:com|org)\\/\\/?(?:[0-9a-z]{2}\\/){2,3}[0-9a-f]{32}\\.js"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[^\\/]+\\/[g-z][0-9a-z_-]{11,12}\\/[0-9a-f]{10}\\.js(?:[?#]|$)"
+      }
+    ],
+    "ublock-privacy": [
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "\\.com\\/[-_0-9a-zA-Z]{4,}\\/[-\\/_0-9a-zA-Z]{25,}$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https:\\/\\/[0-9a-z]{7,25}\\.com\\/v2(?:\\/0\\/)?(?=[-_0-9a-z]{0,84}[A-Z])(?=[-_a-zA-Z]{0,84}[0-9])[-_0-9a-zA-Z]{54,85}(#\\?v=[0-9a-f]{32})?$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/cdn\\.jsdelivr\\.net\\/npm\\/[-a-z_]{4,22}@latest\\/dist\\/script\\.min\\.js$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[0-9a-z]{7,25}\\.com\\/(?:assets|build|bundles|chunks|dist|files|j|public|scripts|static)?\\/?(?:js\\/)?[0-9_a-z]{6,16}\\/?[0-9_a-z]{5,120}(?:[-.](?:app|bundle|ma?in|module|prod|index|v\\d|vendor))?(?:\\.js)?(?:\\?r=\\d)?$"
+      }
+    ],
+    "ublock-lite": [
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[-a-z]{5,12}\\.[a-z]{3,6}\\/[0-9a-h]{1,17}\\?[0-9a-zA-Z]{1,21}="
+      }
+    ],
+    "badware": [
+      {
+        "error": "regex: syntaxError",
+        "pattern": "\\.cloudfront\\.net\\/(?=[a-z]{0,6}\\d)[a-f0-9]{7}\\.js$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z0-9]{50,}\\.[a-z0-9]{4,11}\\.com\\/[a-zA-Z0-9]{50,}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z0-9]{50,}\\.[a-z0-9]{4,11}\\.ru\\/[a-zA-Z0-9]{50,}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z0-9]{50,}\\.[a-z0-9]{4,11}\\.su\\/[a-zA-Z0-9]{50,}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "\\/(?:[0-9a-z]{7,25}-){9,13}[0-9a-z]{10,15}\\/(?:[0-9a-z]+\\/)+index\\.php"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z]{12,15}\\.com\\/\\?p=[0-9a-f]{32}&u=[0-9a-f]{138}\\b"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z]{5,20}-[0-9a-z]{16}\\.z0\\d\\.azurefd\\.net\\/[0-9A-Za-z]+0[0-9A-Za-z]+\\/index\\.html"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https:\\/\\/pub-[0-9a-f]{32}\\.r2\\.dev\\/(?=[-%0-9a-z]*[A-Z])[-%0-9A-Za-z]+-\\d+\\.html$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/www\\.[a-z]{12,}\\.com\\/[-a-z]*%E[%0-9A-F]{20,}-[-0-9a-z]{3,}%E[-%0-9A-Fa-z]{70,}-p-\\d{3,5}\\.html$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[0-9a-z]*\\.?[-0-9a-z]{3,}\\.[a-z]{2,11}\\.?[a-z]{0,7}\\/(?:[0-9a-z]{6,10}\\/)?\\/?(?:article\\d{4}\\.doc)?\\?(?:cid=[0-9a-z]+&)?o=[0-9a-z]{7}(?:&t=\\d+)?&u=[0-9a-z]{7}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[0-9a-z]*\\.?[-0-9a-z]{3,}\\.[a-z]{2,11}\\.?[a-z]{0,7}\\/(?:[0-9a-z]{6,10}\\/)?\\/?(?:article\\d{4}\\.doc)?\\?(?:cid=[0-9a-z]+&)?u=[0-9a-z]{7}(?:&t=\\d+)?&o=[0-9a-z]{7}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[0-9a-z]{6,8}\\.[a-z]{2,10}\\/[!.+,=?@\\[][\\/0-9a-z]{20,30}\\.[-a-z]{2,7}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z]{16,}\\.s3\\.[-a-z]+1\\.amazonaws\\.com\\/[a-z]{66,}(?:\\/[a-z]{45})?\\.html"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/(?:[a-z]{3,5}|[ej][ac])\\.[a-z]{4,10}\\.[a-z]{2,6}\\/item-(?:[0-9A-Za-z]{10}|\\d{8}|[0-9a-f]{32})\\.html$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/(?:[a-z]{4,5}|[ej][ac])\\.[a-z]{4,10}\\.[a-z]{2,6}\\/item-(?:[0-9A-Za-z]{10}|\\d{8}|[0-9a-f]{32})\\.html$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https:\\/\\/(?:www\\d\\.)?[-a-z]{6,}\\.(?:club|com|info|net|org)\\/(?=[-_a-zA-Z]{0,42}\\d)(?=[-_0-9a-z]{0,42}[A-Z])[-_0-9a-zA-Z]{43}\\/\\?(?:pub|s)id=[-_0-9a-z{}]{1,32}(?:&qs\\d=\\S+)?&cid=[-_0-9a-zA-Z]{10,36}(?:&s=0\\.\\d+)?(?:#\\S+)?$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https:\\/\\/(?:www\\d\\.)?[-a-z]{6,}\\.(?:club|com|info|net|org)\\/(?=[-_a-zA-Z]{0,42}\\d)(?=[-_0-9a-z]{0,42}[A-Z])[-_0-9a-zA-Z]{43}\\/\\?cid=[-_0-9a-zA-Z]{10,36}(?:&qs\\d=\\S+)?&(?:s|pub)id=[-_0-9a-z{}]{1,32}(?:&s=0\\.\\d+)?(?:#\\S+)?$"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https:\\/\\/(?:www\\d\\.)?[-a-z]{6,}\\.(?:club|com|info|net|org)\\/(?=[-_a-zA-Z]{0,42}\\d)(?=[-_0-9a-z]{0,42}[A-Z])[-_0-9a-zA-Z]{43}\\/\\?clickID=[0-9a-f]{32}&sourceID=\\d+$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z0-9]{2,}\\.[a-z0-9]{4,11}\\.com\\/[a-zA-Z0-9]{30,}\\?[a-zA-Z0-9]{25,}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-z]{7,}\\.com\\/go\\/[a-f0-9]{8}(-[a-f0-9]{4}){3}-[a-f0-9]{12}\\b"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/www\\.[a-z]{9,20}\\.com\\/o-[a-z]{4}-[a-z]\\d{2}-[a-f0-9]{32}\\b"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[0-9a-z]{3,}\\.[-a-z]{10,}\\.(?:li[fv]e|top|xyz)\\/[a-z]{8}\\/(?:article\\d{4}\\.doc)?\\?utm_campaign=\\w{40,}"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/(?:[a-f0-9]+\\.)?[a-f0-9]{58}\\.pages\\.dev\\/"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/pub-[a-f0-9]{32}\\.r2\\.dev/be[a0-9]\\d{2,3}\\.html\\b"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z0-9]{2,}\\.[a-z0-9]{4,11}\\.ru\\/[a-zA-Z0-9]{30,}\\?[a-zA-Z0-9]{25,}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[a-f0-9]{32}\\.[a-z]{7}\\.sbs\\b"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z0-9]{2,}\\.[a-z0-9]{4,11}\\.su\\/[a-zA-Z0-9]{30,}\\?[a-zA-Z0-9]{25,}$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "\\.temporary\\.site\\/service\\/[a-f0-9]{32}\\/"
+      },
+      {
+        "error": "regex: syntaxError",
+        "pattern": "^https:\\/\\/[0-9a-z]{7}\\.([0-9a-z]{7})\\.top\\/[0-9a-z]{7}\\?t=\\1&cid=[0-9a-z]+"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[a-z]{5,7}\\.[0-9a-z]{12}\\.top\\/[0-9a-f]{32}\\/[0-9-a-f]{32}\\/$"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https?:\\/\\/[-a-z0-9]{25,}\\.vercel\\.app\\/id\\/\\d{15,17}\\.html\\b"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/[-a-z]{16,}\\.z\\d{2}\\.web\\.core\\.windows\\.net\\/[a-z]{70,}(\\/[a-z]{40,})?\\.html"
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/(?:[-a-z0-9]{2,}\\.){1,2}(?:[a-z]{2,3}|click|online)\\/(?:[-a-z0-9]+\\/){1,4}[a-zA-Z0-9]{150}\\/index\\?a="
+      },
+      {
+        "error": "regex: memoryLimitExceeded",
+        "pattern": "^https:\\/\\/(?:[-a-z0-9]{2,}\\.){1,2}(?:[a-z]{2,3}|click|online)\\/(?:[-a-z0-9]+\\/){1,4}[a-zA-Z0-9]{150}\\/verify\\b"
+      }
+    ]
+  },
+  "lists": {
+    "easylist": {
+      "network": 61142,
+      "cosmetic": 24983,
+      "skipped": {
+        "cancelled by $badfilter": 13,
+        "$csp not supported": 2,
+        "cosmetic exception without a plain host": 8,
+        "selector Chromium rejects": 4,
+        "procedural selector": 6
+      },
+      "notes": {}
+    },
+    "easyprivacy": {
+      "network": 57208,
+      "cosmetic": 53,
+      "skipped": {
+        "cancelled by $badfilter": 30,
+        "too broad (no pattern and no domain)": 1,
+        "domain= excludes an entity": 2,
+        "$csp not supported": 2,
+        "HTML filtering": 1,
+        "$redirect-rule for something no list is known to block": 1
+      },
+      "notes": {
+        "badfilter directives applied": 1
+      }
+    },
+    "ublock-filters": {
+      "network": 6531,
+      "cosmetic": 16910,
+      "skipped": {
+        "$replace not supported": 14,
+        "$csp not supported": 63,
+        "cosmetic exception without a plain host": 7,
+        "$header not supported": 41,
+        "$strict3p not supported": 4,
+        "$strict1p not supported": 11,
+        "$popup": 5,
+        "unknown option $top": 3,
+        "pattern not expressible": 3,
+        "$uritransform not supported": 11,
+        "$urlskip not supported": 26,
+        "domain= only entity or regex": 1,
+        "regex removeparam": 6,
+        "cancelled by $badfilter": 1,
+        "too broad (no pattern and no domain)": 1,
+        "$cname not supported": 2,
+        "$ipaddress not supported": 2,
+        "$inline-script not supported": 1,
+        "unknown option $requestheader": 1,
+        "HTML filtering": 133,
+        "selector Chromium rejects": 8,
+        "regex or unusable domain": 1,
+        "$redirect-rule for something no list is known to block": 335
+      },
+      "notes": {
+        "badfilter directives applied": 36
+      }
+    },
+    "ublock-privacy": {
+      "network": 1486,
+      "cosmetic": 365,
+      "skipped": {
+        "regex removeparam": 4,
+        "$urlskip not supported": 217,
+        "$strict1p not supported": 2,
+        "$strict3p not supported": 5,
+        "$header not supported": 4,
+        "$permissions not supported": 5,
+        "$uritransform not supported": 9,
+        "$csp not supported": 17,
+        "$replace not supported": 1,
+        "HTML filtering": 6
+      },
+      "notes": {
+        "badfilter directives applied": 6
+      }
+    },
+    "ublock-unbreak": {
+      "network": 1943,
+      "cosmetic": 614,
+      "skipped": {
+        "$cname not supported": 28,
+        "$csp not supported": 4,
+        "$inline-script not supported": 1,
+        "$permissions not supported": 1,
+        "$replace not supported": 1,
+        "regex removeparam": 1,
+        "$strict1p not supported": 2,
+        "$strict3p not supported": 1,
+        "HTML filtering": 17,
+        "$redirect-rule for something no list is known to block": 56
+      },
+      "notes": {
+        "badfilter directives applied": 217
+      }
+    },
+    "ublock-quick-fixes": {
+      "network": 98,
+      "cosmetic": 310,
+      "skipped": {
+        "$replace not supported": 6,
+        "pattern not expressible": 2,
+        "$header not supported": 3,
+        "$strict3p not supported": 1,
+        "$uritransform not supported": 4,
+        "HTML filtering": 8,
+        "selector Chromium rejects": 3,
+        "$redirect-rule for something no list is known to block": 4
+      },
+      "notes": {
+        "badfilter directives applied": 7
+      }
+    },
+    "ublock-lite": {
+      "network": 60,
+      "cosmetic": 19,
+      "skipped": {
+        "$csp not supported": 3
+      },
+      "notes": {
+        "badfilter directives applied": 2
+      }
+    },
+    "badware": {
+      "network": 4603,
+      "cosmetic": 141,
+      "skipped": {
+        "$ipaddress not supported": 37,
+        "$header not supported": 2,
+        "$strict1p not supported": 4,
+        "$strict3p not supported": 2
+      },
+      "notes": {}
+    }
+  }
+}
