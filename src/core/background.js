@@ -66,8 +66,10 @@ chrome.runtime.onInstalled.addListener(() => report(sync()));
 if (m.scripts) for (const e of [chrome.permissions.onAdded, chrome.permissions.onRemoved]) e.addListener(() => report(sync()));
 // Registrations outlive a browser restart. This only finishes a sync the last session did not, or restores scripts the browser lost.
 if (m.scripts || m.rulesets || m.menus || bg.onSync) chrome.runtime.onStartup.addListener(() => report((async () => {
-  const { state, options } = await load();
-  if ((await store.get(PENDING))[PENDING] || (m.scripts && (await chrome.scripting.getRegisteredContentScripts()).length < (await allowedScripts(state, options)).length)) await sync();
+  const all = await store.get(m.scripts ? [PENDING, 'state', KEY] : PENDING);
+  if (all[PENDING]) return sync();
+  if (m.scripts && (await chrome.scripting.getRegisteredContentScripts()).length <
+      (await allowedScripts(all.state ?? {}, resolveOptions(m, all[KEY]))).length) await sync();
 })()));
 
 /** Names come from messages and the browser: only a handler the module itself defines counts, never something inherited. */

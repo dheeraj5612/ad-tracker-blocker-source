@@ -22,6 +22,19 @@ export default async (t) => {
   await until('typed text saved', (s) => s[KEY].word === 'from elsewhere typed' && s[KEY].sites.join() === 'a.com');
   await until('typed text applied', (s) => s.synced.options.sites.join() === 'a.com');
 
+  await set({ sites: ['one.test','two.test'] }, { off: ['away.test','other.test'] });
+  await open();
+  for (const [label, value] of [['Remove an entry','one.test'], ['Excluded sites','away.test']]) {
+    const panel = ext.locator('details').filter({hasText:label});
+    await panel.locator('summary').click();
+    await panel.locator('select').selectOption(value);
+    await panel.locator('button').click();
+    await until('removed ' + value, s => ![...s[KEY].sites, ...s.state.off].includes(value));
+  }
+  await open();
+  assert.equal(await field('Extra sites, one per line').inputValue(), 'two.test');
+  assert.deepEqual((await stored()).state.off, ['other.test']);
+
   // Out of range: explained, not saved.
   await field('Font size (px)').fill('99'); await field('Font size (px)').press('Tab');
   assert.equal(await field('Font size (px)').getAttribute('aria-invalid'), 'true');

@@ -46,13 +46,21 @@ async function buildOne(m, version, from, outRoot) {
   const out = path.join(outRoot, m.id), dir = path.join(from, m.id), to = path.join(out, 'modules', m.id);
   await mkdir(to, { recursive: true });
   const hasBg = existsSync(path.join(dir, 'background.js'));
+  // Leave build-only metadata and unused registration data out of runtime bundles.
+  const { id, name, options, description, commands, scripts, menus, rulesets } = m;
+  const popup = { id, name, options, description, commands: commands?.map(({name,label}) => ({name,label})),
+    scripts: scripts?.filter(s => s.optional).map(({matches,when,optional}) => ({matches,when,optional})) };
+  const worker = { id, name, menus, scripts, commands: !!commands, omnibox: !!m.omnibox,
+    options: options?.map(({key,type,default:d,choices}) => ({key,type,default:d,choices})),
+    rulesets: rulesets?.map(({id,when}) => ({id,when})) };
   const virtual = {
     name: 'virtual',
     setup(b) {
       b.onResolve({ filter: /^virtual:/ }, (a) => ({ path: a.path, namespace: 'v' }));
       b.onLoad({ filter: /.*/, namespace: 'v' }, (a) => ({
         resolveDir: src, loader: 'js',
-        contents: a.path === 'virtual:module' ? `export default ${JSON.stringify(m)}`
+        contents: a.path === 'virtual:module' ? `export default ${JSON.stringify(worker)}`
+          : a.path === 'virtual:popup' ? `export default ${JSON.stringify(popup)}`
           : hasBg ? `export { default } from ${JSON.stringify(path.join(dir, 'background.js'))}` : 'export default {}',
       }));
     },

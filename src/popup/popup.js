@@ -1,4 +1,4 @@
-import m from 'virtual:module';
+import m from 'virtual:popup';
 import { PENDING, coveringSite, isOn, resolveOptions, siteOf } from '../core/settings.js';
 
 const $ = (id) => document.getElementById(id);
@@ -61,6 +61,26 @@ function typed(o, input, get, put) {
   renders.push(() => { if (document.activeElement !== input) put(opts[o.key]); });
   return Object.assign([input], { after: [note] });
 }
+// Only materialize the picker when opened, even for very long lists.
+function removal(label, values, remove) {
+  const summary = el('summary'), picker = el('select', { ariaLabel: label });
+  const button = el('button', { textContent: 'Remove', onclick: () => {
+    const value = picker.value;
+    change(() => remove(value));
+  } });
+  const panel = el('details', {}, summary, el('div', { className: 'opt' }, picker, button));
+  const update = () => {
+    const entries = values(), selected = picker.value;
+    panel.hidden = !entries.length;
+    summary.textContent = label + ' (' + entries.length + ')';
+    if (!entries.length) panel.open = false;
+    if (!panel.open) { picker.replaceChildren(); return; }
+    picker.replaceChildren(...entries.map(v => new Option(v, v, false, v === selected)));
+  };
+  panel.ontoggle = update;
+  renders.push(update);
+  return panel;
+}
 function field(o) {
   let parts;
   if (o.type === 'bool') parts = bool(o);
@@ -74,6 +94,10 @@ function field(o) {
   } else if (o.type === 'list') {
     const input = el('textarea', { rows: 3 });
     parts = typed(o, input, () => input.value.split('\n').map((s) => s.trim()).filter(Boolean), (v) => { input.value = v.join('\n'); });
+    parts.after.push(removal('Remove an entry', () => opts[o.key], v => {
+      const i = opts[o.key].indexOf(v);
+      if (i >= 0) opts[o.key].splice(i, 1);
+    }));
   } else {
     const input = el('input', { type: 'text' });
     parts = typed(o, input, () => input.value, (v) => { input.value = v; });
@@ -112,6 +136,11 @@ function build() {
   if (icon) { $('icon').src = `/${icon}`; $('icon').hidden = false; }
   $('on').onchange = (e) => { const on = e.target.checked; change(() => { state.on = on; }); };
   renders.push(() => { $('on').checked = isOn(state); });
+  const exclusions = removal('Excluded sites', () => state.off ?? [], v => {
+    state.off = (state.off ?? []).filter(h => h !== v);
+  });
+  $('excluded').append(exclusions);
+  renders.push(() => { $('excluded').hidden = exclusions.hidden; });
   $('opts').append(...(m.options ?? []).map(field));
   $('opts').hidden = !m.options?.length;
   $('cmds').hidden = !m.commands?.length;
