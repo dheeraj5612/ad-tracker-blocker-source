@@ -5,7 +5,7 @@ import {
   compile, compileCosmetic, compileNetwork, convertPattern, isCheapGeneric, parseCosmetic, parseNetwork, preprocess, asciiHost,
   compilePopup, NOOP_JS, PRIORITY, STANDINS,
 } from '../scripts/adblock-compiler.mjs';
-import { cosmeticFor, keysFor } from '../src/modules/adblock/lookup.js';
+import { cosmeticFor, keysFor, hostCache } from '../src/modules/adblock/lookup.js';
 import { isPopupAd, prepare } from '../src/modules/adblock/popup-match.js';
 import { covering, remember } from '../src/modules/adblock/scriptlet-hosts.js';
 import { addCosmetic, buildScriptlets, parseExtended, unsafeStyle, withoutCovered } from '../scripts/ubo-extended.mjs';
@@ -337,4 +337,15 @@ test('the committed every-page stylesheet holds only cheap selectors', async () 
     assert.ok(selectors.length > 100, f);
     assert.deepEqual(selectors.filter((s) => !isCheapGeneric(s)), [], f);
   }
+});
+
+test('cosmetic prewarming reuses only bounded host results', () => {
+  const get = hostCache({s:['.a','x'.repeat(9000)],h:{a:[0],big:[1]},x:{},off:[]},2);
+  const a = get('a'), b = get('b');
+  assert.match(a.css,/\.a/);
+  assert.equal(b.css,'');
+  assert.equal(get('a'),a);
+  get('c');
+  assert.notEqual(get('b'),b);
+  assert.notEqual(get('big'),get('big'));
 });

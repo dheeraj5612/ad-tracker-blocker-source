@@ -34,3 +34,19 @@ export function cosmeticFor(data, host) {
   for (let i = 0; i < selectors.length; i += 100) css += `${selectors.slice(i, i + 100).join(',\n')}{display:none!important}\n`;
   return { css, procedural };
 }
+
+/** Host-only results derived from the immutable bundled rules. Avoid caching
+ * unbounded CSS, long hostnames or oversized procedural lists. */
+export function hostCache(data, limit = 32) {
+  const recent = new Map();
+  return host => {
+    let result = recent.get(host);
+    if (result) recent.delete(host);
+    else result = cosmeticFor(data, host);
+    if (host.length <= 255 && result.css.length <= 8192 && result.procedural.length <= 64) {
+      if (recent.size >= limit) recent.delete(recent.keys().next().value);
+      recent.set(host, result);
+    }
+    return result;
+  };
+}

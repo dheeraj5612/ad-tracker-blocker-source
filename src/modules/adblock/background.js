@@ -1,17 +1,30 @@
 // Site-specific cosmetic filters live here, so that a page only ever receives its own host's selectors.
-import { cosmeticFor } from './lookup.js';
+import { hostCache } from './lookup.js';
 import './popups.js';
 import { catchUp, register, visit } from './scriptlets.js';
 import { allowed, current } from './state.js';
 
 let data;
-// Read once per worker lifetime, on the first page that needs it.
-const load = () => (data ??= fetch(chrome.runtime.getURL('modules/adblock/static/cosmetic.json')).then((r) => r.json()).catch((e) => { data = undefined; throw e; }));
-
-async function hide({ tabId, frameId, documentId, url }) {
+// Overlap bundled rule parsing and host selection with main-frame navigation.
+// The committed document still goes through the current permissions and URL.
+function load() {
+  if (!data) {
+    const pending = fetch(chrome.runtime.getURL('modules/adblock/static/cosmetic.json'))
+      .then(r => r.json()).then(rules => hostCache(rules))
+      .catch(error => { if (data === pending) data = undefined; throw error; });
+    data = pending;
+  }
+  return data;
+}
+async function filters({ tabId, frameId, url }) {
   if ((await current()).options.cosmetic === false || !(await allowed({ tabId, frameId, url }))) return;
   const host = new URL(url).hostname.replace(/\.$/, '');
-  const { css, procedural } = cosmeticFor(await load(), host), target = { tabId, documentIds: [documentId] };
+  return (await load())(host);
+}
+async function hide(d) {
+  const result = await filters(d);
+  if (!result) return;
+  const { css, procedural } = result, target = { tabId: d.tabId, documentIds: [d.documentId] };
   // The document can be gone before the style arrives; that is not an error.
   if (css) await chrome.scripting.insertCSS({ target, css, origin: 'USER' }).catch(() => {});
   if (!procedural.length) return;
@@ -21,12 +34,16 @@ async function hide({ tabId, frameId, documentId, url }) {
     .catch(() => {});
 }
 const web = { url: [{ schemes: ['http', 'https'] }] };
-chrome.webNavigation.onBeforeNavigate.addListener(visit, web);
+chrome.webNavigation.onBeforeNavigate.addListener(d => {
+  visit(d);
+  if (d.frameId === 0) filters(d).catch(() => {}); // Committed load retries on failure.
+}, web);
 chrome.webNavigation.onCommitted.addListener((d) => { catchUp(d); hide(d); }, web);
 
 export default {
   // The core has just unregistered every content script, so the scriptlets are registered again.
-  onSync: async () => {
+  onSync: async ({ on, options }) => {
+    if (!on || options.cosmetic === false) data = undefined;
     await register();
     // Written to disk by earlier versions.
     await chrome.storage.local.remove('adblock:scriptlet-hosts');

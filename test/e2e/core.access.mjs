@@ -13,6 +13,8 @@ export default async (t) => {
   await open(null, 'chrome.permissions.request = async () => { window.asked = true; return true; }');
   await ext.getByRole('button', { name: 'Allow site access' }).click();
   await ext.waitForFunction(() => window.asked);
+  // The permission request starts before the popup finishes saving. Do not race the next fixture write.
+  await ext.evaluate(() => navigator.locks.request("settings", () => null));
 
   // Per-site switch: a subdomain that is off because of its parent says so, and can be switched on.
   await set({}, { off: ['example.test'] });
