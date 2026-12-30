@@ -19,11 +19,16 @@ export default async (t) => {
   // Per-site switch: a subdomain that is off because of its parent says so, and can be switched on.
   await set({}, { off: ['example.test'] });
   await open('https://mail.example.test/');
-  assert.equal(await ext.locator('#host').textContent(), 'On for example.test'); assert.ok(!await ext.locator('#site').isChecked());
+  assert.equal(await ext.locator('#host').textContent(), 'On for example.test');
+  assert.equal(await ext.locator('#site-text').textContent(), 'Off');
+  assert.ok(!await ext.locator('#site').isChecked());
+  assert.ok(!await visible('#reload'));
   await ext.locator('#site').click();
   await until('parent entry removed', (s) => !s.synced.offHosts.length && !s.state.off.length);
   await ext.locator('#site').click();
-  await until('this site only', (s) => s.state.off.join() === 'mail.example.test'); assert.ok(await visible('#reload'));
+  await until('this site only', (s) => s.state.off.join() === 'mail.example.test');
+  await ext.getByRole('button', { name: 'Reload', exact: true }).waitFor();
+  assert.ok(await ext.getByText('Reload this page to apply.').isVisible());
   await open('https://www.gov.uk/');
   await ext.locator('#site').click();
   await until('not the whole registry', (s) => s.state.off.includes('www.gov.uk') && !s.state.off.includes('gov.uk'));

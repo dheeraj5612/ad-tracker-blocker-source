@@ -24,11 +24,11 @@ export default async (t) => {
 
   await set({ sites: ['one.test','two.test'] }, { off: ['away.test','other.test'] });
   await open();
-  for (const [label, value] of [['Remove an entry','one.test'], ['Excluded sites','away.test']]) {
-    const panel = ext.locator('details').filter({hasText:label});
-    await panel.locator('summary').click();
-    await panel.locator('select').selectOption(value);
-    await panel.locator('button').click();
+  for (const [section, value] of [['#opts', 'one.test'], ['#excluded', 'away.test']]) {
+    const panel = ext.locator(section);
+    const entry = panel.getByRole('listitem').filter({ hasText: value });
+    assert.equal(await entry.getByText(value, { exact: true }).isVisible(), true);
+    await entry.getByRole('button', { name: `Remove ${value}`, exact: true }).click();
     await until('removed ' + value, s => ![...s[KEY].sites, ...s.state.off].includes(value));
   }
   await open();

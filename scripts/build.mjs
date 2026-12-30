@@ -53,13 +53,15 @@ async function buildOne(m, version, from, outRoot) {
   const worker = { id, name, menus, scripts, commands: !!commands, omnibox: !!m.omnibox,
     options: options?.map(({key,type,default:d,choices}) => ({key,type,default:d,choices})),
     rulesets: rulesets?.map(({id,when}) => ({id,when})) };
+  const detail = { tabs:'store.js', github:'secret.js' }[id];
   const virtual = {
     name: 'virtual',
     setup(b) {
       b.onResolve({ filter: /^virtual:/ }, (a) => ({ path: a.path, namespace: 'v' }));
       b.onLoad({ filter: /.*/, namespace: 'v' }, (a) => ({
         resolveDir: src, loader: 'js',
-        contents: a.path === 'virtual:module' ? `export default ${JSON.stringify(worker)}`
+        contents: a.path === 'virtual:detail' ? (detail ? 'import * as data from '+JSON.stringify(path.join(dir,detail))+'; export default data' : 'export default {}')
+          : a.path === 'virtual:module' ? `export default ${JSON.stringify(worker)}`
           : a.path === 'virtual:popup' ? `export default ${JSON.stringify(popup)}`
           : hasBg ? `export { default } from ${JSON.stringify(path.join(dir, 'background.js'))}` : 'export default {}',
       }));

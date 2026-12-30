@@ -1,7 +1,7 @@
 // Original logo family for 22 browser utilities.
 // Art is drawn on a 96x96 stage. At size > 48 it sits in the central 96x96 of the
-// 128 viewBox (Web Store margins). At size <= 48 it fills the viewBox, so 6 stage
-// units = 1px at 16 and block edges land on whole pixels.
+// 128 viewBox (Web Store margins). At 48px it fills the viewBox. Toolbar artwork at 16px and
+// 32px uses its own grid.
 
 const W = '#FFFDF8';
 
@@ -15,10 +15,25 @@ const line = (d, w, c = W) =>
 const soft = (d, w, f) =>
   `<path d="${d}" fill="${f}" stroke="${f}" stroke-width="${w}" stroke-linejoin="round"/>`;
 
+// Explicit toolbar artwork on a 16px grid. Whole-unit boundaries also align
+// at 32px; that size restores a few details where the extra pixels help.
+const amber = '#FFD166';
+const rect = (x, y, width, height, color = W, radius = 0) =>
+  `<rect x="${x}" y="${y}" width="${width}" height="${height}" rx="${radius}" fill="${color}"/>`;
+const circle = (x, y, radius, color = W) =>
+  `<circle cx="${x}" cy="${y}" r="${radius}" fill="${color}"/>`;
+const path = (data, color) => `<path d="${data}" fill="${color}"/>`;
+const stroke = (data, color = W, width = 2) =>
+  `<path d="${data}" fill="none" stroke="${color}" stroke-width="${width}" stroke-linecap="round" stroke-linejoin="round"/>`;
+
 // Each entry: a = main gradient, b = optional second gradient,
 // draw({A, B, cut, small}) -> markup. cut(maskMarkup, art) removes black areas from art.
 const logos = {
   adblock: {
+    toolbar: (large) =>
+      path('M8 0 15 3v4c0 4-3 7-7 9-4-2-7-5-7-9V3Z', '#D34459') +
+      path('M4 6h3l4-2v7L7 9H4Z', W) +
+      (large ? path('M5 9h2l1 3H6Z', W) : ''),
     a: ['#FF6464', '#B80F35'],
     draw: ({ A }) =>
       soft('M48 7L83 19V46C83 66 69 81 48 89C27 81 13 66 13 46V19Z', 14, A) +
@@ -31,6 +46,11 @@ export const ids = Object.keys(logos);
 export function svg(id, size = 128) {
   if (!Object.hasOwn(logos, id)) throw new Error(`Unknown logo id: ${id}`);
   if (!Number.isFinite(size) || size <= 0) throw new RangeError(`Invalid size: ${size}`);
+  if (size === 16 || size === 32) {
+    const art = logos[id].toolbar(size === 32);
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${size}" height="${size}" viewBox="0 0 16 16">${art}</svg>`;
+  }
+
   const { a, b, draw } = logos[id];
   const small = size <= 24;
   const key = `logo-${id}-${size}`.replace('.', '_');
