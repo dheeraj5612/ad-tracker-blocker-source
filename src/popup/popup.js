@@ -1,4 +1,5 @@
 import m from 'virtual:popup';
+import { exportSettings, parseBackup, preset, summarize } from '../core/backup.js';
 import { PENDING, coveringSite, isOn, resolveOptions, siteOf } from '../core/settings.js';
 
 const $ = (id) => document.getElementById(id);
@@ -175,6 +176,35 @@ function build() {
     $('cmds').append(b);
   }
 }
+function buildTools() {
+  if (!m.options?.length) return;
+  $('tools').hidden = false;
+  // Switches that need extra site access stay manual: the browser only asks from their own click.
+  const gated = (m.scripts ?? []).filter((s) => s.optional).map((s) => s.when);
+  const apply = (name) => change(() => { Object.assign(opts, preset(m, name, gated)); }).then(render);
+  $('all').onclick = () => apply('all');
+  $('defaults').onclick = () => apply('defaults');
+  $('export').onclick = () => attempt(async () => {
+    await locked(read);
+    const url = URL.createObjectURL(new Blob([exportSettings(m, state, opts)], { type: 'application/json' }));
+    el('a', { href: url, download: `${m.id}-settings.json` }).click();
+    URL.revokeObjectURL(url);
+  });
+  $('import').onclick = () => $('file').click();
+  $('file').onchange = async () => {
+    const [file] = $('file').files;
+    $('file').value = '';
+    if (!file) return;
+    let backup;
+    if (!await attempt(async () => { backup = parseBackup(m, await file.text()); })) return;
+    await change(() => { Object.assign(opts, backup.options); state.off = backup.off; });
+    render();
+  };
+  renders.push(() => {
+    const { on, total } = summarize(m, opts);
+    $('summary').textContent = `${on} of ${total} protections on`;
+  });
+}
 async function buildSite() {
   [tab] = await chrome.tabs.query({ active: true, currentWindow: true });
   try { const u = new URL(tab.url); if (/^https?:$/.test(u.protocol)) host = u.hostname; } catch {}
@@ -195,6 +225,7 @@ async function buildSite() {
 }
 
 build();
+buildTools();
 await attempt(async () => {
   const [pending] = await Promise.all([read(), buildSite()]);
   render();

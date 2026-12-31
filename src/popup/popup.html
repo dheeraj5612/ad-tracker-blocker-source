@@ -28,6 +28,7 @@ details select{flex:1;min-width:0}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .bad,#err{color:var(--bad)}.bad{font-size:13px;margin:2px 0 6px}#err{padding:10px 16px;border-bottom:1px solid var(--line)}
 [aria-invalid=true]{border-color:var(--bad)!important}[hidden]{display:none!important}
+.tools{display:flex;flex-wrap:wrap;gap:8px;padding-top:6px}.tools button{flex:1 1 140px}
 @media(forced-colors:active){[role=switch]{appearance:auto;width:18px!important;height:18px!important}[role=switch]::before{content:none}}
 </style>
 <header><img id="icon" alt="" width="24" height="24" hidden><h1 id="name"></h1><label><input type="checkbox" role="switch" id="on">On</label></header>
@@ -38,5 +39,6 @@ details select{flex:1;min-width:0}
 <section id="here" hidden><label class="opt"><span id="host"></span><input type="checkbox" role="switch" id="site"></label><p class="dim" id="ms"></p><button id="reload" hidden>Reload tab to apply</button></section>
 <section id="excluded" hidden></section>
 <section id="opts" hidden></section>
+<section id="tools" hidden><p class="dim" id="summary" role="status"></p><details><summary>Presets and backup</summary><div class="tools"><button id="all">Turn everything on</button><button id="defaults">Restore defaults</button><button id="export">Export settings</button><button id="import">Import settings</button></div><input type="file" id="file" accept="application/json,.json" aria-label="Settings backup file" hidden></details></section>
 </main>
 <script type="module" src="popup.js"></script>
