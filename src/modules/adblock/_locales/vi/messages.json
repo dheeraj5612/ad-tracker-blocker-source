@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Trình chặn quảng cáo & trình theo dõi"
+  },
+  "extDescription": {
+    "message": "Chặn quảng cáo, trình theo dõi, cửa sổ bật lên quảng cáo và trang web độc hại, ẩn khung quảng cáo còn sót và xóa mã theo dõi. Sử dụng danh sách uBlock Origin."
+  },
+  "opt_ads": {
+    "message": "Chặn quảng cáo"
+  },
+  "opt_trackers": {
+    "message": "Chặn trình theo dõi"
+  },
+  "opt_popups": {
+    "message": "Đóng cửa sổ bật lên quảng cáo"
+  },
+  "opt_popupPairs": {
+    "message": "Giữ cửa sổ bật lên mở cho các cặp máy chủ chính xác, mỗi dòng một cặp: portal.example > login.example (tối đa 500). Quy tắc mạng vẫn áp dụng."
+  },
+  "opt_badware": {
+    "message": "Chặn trang web có mã độc và lừa đảo"
+  },
+  "opt_cosmetic": {
+    "message": "Ẩn khung quảng cáo còn sót"
+  },
+  "opt_params": {
+    "message": "Xóa tham số theo dõi khỏi địa chỉ"
+  },
+  "opt_scriptlets": {
+    "message": "Vô hiệu hóa tập lệnh quảng cáo trên các trang cần thiết"
+  },
+  "opt_gpc": {
+    "message": "Gửi Global Privacy Control (làm trang chậm hơn một chút)"
+  },
+  "opt_blockEmbedded": {
+    "message": "Chặn yêu cầu bên thứ ba tới các tên miền này, không chặn truy cập trực tiếp (mỗi dòng một tên miền, bao gồm tên miền phụ, tối đa 500)"
+  },
+  "opt_quietSites": {
+    "message": "Trang web yên tĩnh: chặn tập lệnh, khung và ping bên thứ ba do các tên miền này yêu cầu (mỗi dòng một, bao gồm tên miền phụ, tối đa 500)"
+  },
+  "onLabel": {
+    "message": "Bật"
+  },
+  "reloadTab": {
+    "message": "Tải lại thẻ để áp dụng"
+  },
+  "presetsAndBackup": {
+    "message": "Cài đặt sẵn và sao lưu"
+  },
+  "turnEverythingOn": {
+    "message": "Bật tất cả"
+  },
+  "restoreDefaults": {
+    "message": "Khôi phục mặc định"
+  },
+  "exportSettings": {
+    "message": "Xuất cài đặt"
+  },
+  "importSettings": {
+    "message": "Nhập cài đặt"
+  },
+  "backupFileLabel": {
+    "message": "Tệp sao lưu cài đặt"
+  },
+  "errActionFailed": {
+    "message": "Không thực hiện được: $1"
+  },
+  "errNoAnswer": {
+    "message": "tiện ích không phản hồi"
+  },
+  "remove": {
+    "message": "Xóa"
+  },
+  "removeEntry": {
+    "message": "Xóa một mục"
+  },
+  "errSiteAccessRefused": {
+    "message": "Quyền truy cập trang không được cho phép nên tùy chọn này vẫn tắt."
+  },
+  "noSiteAccessWarning": {
+    "message": "Đang bật, nhưng không có quyền truy cập trang thì không hoạt động."
+  },
+  "allowSiteAccess": {
+    "message": "Cho phép truy cập trang"
+  },
+  "findSetting": {
+    "message": "Tìm cài đặt"
+  },
+  "settingsCount": {
+    "message": "$1 trên $2 cài đặt"
+  },
+  "noMatchingSettings": {
+    "message": "Không có cài đặt phù hợp"
+  },
+  "changed": {
+    "message": "Đã thay đổi"
+  },
+  "excludedSites": {
+    "message": "Trang bị loại trừ"
+  },
+  "protectionsOn": {
+    "message": "Đang bật $1 trên $2 biện pháp bảo vệ"
+  },
+  "onForSite": {
+    "message": "Bật cho $1"
+  },
+  "usedMs": {
+    "message": "Đã dùng $1 ms trên trang này"
+  },
+  "errNotBackup": {
+    "message": "tệp đó không phải là bản sao lưu cài đặt"
+  },
+  "errWrongBackup": {
+    "message": "tệp đó không phải là bản sao lưu cho tiện ích này"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "广告与跟踪器拦截器"
+  },
+  "extDescription": {
+    "message": "拦截广告、跟踪器、广告弹窗和恶意网站，隐藏残留广告框并移除跟踪参数。使用 uBlock Origin 规则列表。"
+  },
+  "opt_ads": {
+    "message": "拦截广告"
+  },
+  "opt_trackers": {
+    "message": "拦截跟踪器"
+  },
+  "opt_popups": {
+    "message": "关闭广告弹窗"
+  },
+  "opt_popupPairs": {
+    "message": "为精确的主机对保留弹窗，每行一对：portal.example > login.example（最多 500 对）。网络规则仍然适用。"
+  },
+  "opt_badware": {
+    "message": "拦截已知的恶意软件和诈骗网站"
+  },
+  "opt_cosmetic": {
+    "message": "隐藏残留广告框"
+  },
+  "opt_params": {
+    "message": "移除网址中的跟踪参数"
+  },
+  "opt_scriptlets": {
+    "message": "在需要的网站上中和广告脚本"
+  },
+  "opt_gpc": {
+    "message": "发送 Global Privacy Control（会使页面稍慢）"
+  },
+  "opt_blockEmbedded": {
+    "message": "拦截对这些域名的第三方请求，但不拦截直接访问（每行一个域名，包含子域名，最多 500 个）"
+  },
+  "opt_quietSites": {
+    "message": "静音网站：拦截这些域名请求的第三方脚本、框架和 ping（每行一个域名，包含子域名，最多 500 个）"
+  },
+  "onLabel": {
+    "message": "开启"
+  },
+  "reloadTab": {
+    "message": "重新加载标签页以应用"
+  },
+  "presetsAndBackup": {
+    "message": "预设与备份"
+  },
+  "turnEverythingOn": {
+    "message": "全部开启"
+  },
+  "restoreDefaults": {
+    "message": "恢复默认设置"
+  },
+  "exportSettings": {
+    "message": "导出设置"
+  },
+  "importSettings": {
+    "message": "导入设置"
+  },
+  "backupFileLabel": {
+    "message": "设置备份文件"
+  },
+  "errActionFailed": {
+    "message": "操作失败：$1"
+  },
+  "errNoAnswer": {
+    "message": "扩展程序未响应"
+  },
+  "remove": {
+    "message": "移除"
+  },
+  "removeEntry": {
+    "message": "移除条目"
+  },
+  "errSiteAccessRefused": {
+    "message": "未允许访问网站，因此此选项保持关闭。"
+  },
+  "noSiteAccessWarning": {
+    "message": "已开启，但没有网站访问权限则不起作用。"
+  },
+  "allowSiteAccess": {
+    "message": "允许网站访问"
+  },
+  "findSetting": {
+    "message": "查找设置"
+  },
+  "settingsCount": {
+    "message": "$1 / $2 项设置"
+  },
+  "noMatchingSettings": {
+    "message": "没有匹配的设置"
+  },
+  "changed": {
+    "message": "已更改"
+  },
+  "excludedSites": {
+    "message": "排除的网站"
+  },
+  "protectionsOn": {
+    "message": "已开启 $1 / $2 项保护"
+  },
+  "onForSite": {
+    "message": "在 $1 上开启"
+  },
+  "usedMs": {
+    "message": "在此页面使用了 $1 ms"
+  },
+  "errNotBackup": {
+    "message": "该文件不是设置备份"
+  },
+  "errWrongBackup": {
+    "message": "该文件不是此扩展程序的备份"
+  }
+}

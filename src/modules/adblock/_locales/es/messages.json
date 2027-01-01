@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Bloqueador de anuncios y rastreadores"
+  },
+  "extDescription": {
+    "message": "Bloquea anuncios, rastreadores, ventanas emergentes y sitios maliciosos, oculta cuadros de anuncios y elimina códigos de seguimiento. Usa las listas de uBlock Origin."
+  },
+  "opt_ads": {
+    "message": "Bloquear anuncios"
+  },
+  "opt_trackers": {
+    "message": "Bloquear rastreadores"
+  },
+  "opt_popups": {
+    "message": "Cerrar ventanas emergentes de anuncios"
+  },
+  "opt_popupPairs": {
+    "message": "Mantener ventanas emergentes abiertas para pares exactos de hosts, uno por línea: portal.example > login.example (máx. 500). Las reglas de red siguen aplicándose."
+  },
+  "opt_badware": {
+    "message": "Bloquear sitios conocidos por malware y estafas"
+  },
+  "opt_cosmetic": {
+    "message": "Ocultar cuadros de anuncios restantes"
+  },
+  "opt_params": {
+    "message": "Eliminar parámetros de seguimiento de las direcciones"
+  },
+  "opt_scriptlets": {
+    "message": "Neutralizar scripts de anuncios en los sitios que lo necesiten"
+  },
+  "opt_gpc": {
+    "message": "Enviar Global Privacy Control (hace las páginas un poco más lentas)"
+  },
+  "opt_blockEmbedded": {
+    "message": "Bloquear solicitudes de terceros a estos dominios, no visitas directas (un dominio por línea, incluye subdominios, máx. 500)"
+  },
+  "opt_quietSites": {
+    "message": "Sitios silenciosos: bloquear scripts, marcos y pings de terceros solicitados por estos dominios (uno por línea, incluye subdominios, máx. 500)"
+  },
+  "onLabel": {
+    "message": "Activado"
+  },
+  "reloadTab": {
+    "message": "Recargar pestaña para aplicar"
+  },
+  "presetsAndBackup": {
+    "message": "Ajustes preestablecidos y copia de seguridad"
+  },
+  "turnEverythingOn": {
+    "message": "Activar todo"
+  },
+  "restoreDefaults": {
+    "message": "Restaurar valores predeterminados"
+  },
+  "exportSettings": {
+    "message": "Exportar configuración"
+  },
+  "importSettings": {
+    "message": "Importar configuración"
+  },
+  "backupFileLabel": {
+    "message": "Archivo de copia de seguridad de configuración"
+  },
+  "errActionFailed": {
+    "message": "Eso no funcionó: $1"
+  },
+  "errNoAnswer": {
+    "message": "la extensión no respondió"
+  },
+  "remove": {
+    "message": "Eliminar"
+  },
+  "removeEntry": {
+    "message": "Eliminar una entrada"
+  },
+  "errSiteAccessRefused": {
+    "message": "No se permitió el acceso al sitio, por lo que esto permanece desactivado."
+  },
+  "noSiteAccessWarning": {
+    "message": "Activado, pero sin acceso al sitio no hace nada."
+  },
+  "allowSiteAccess": {
+    "message": "Permitir acceso al sitio"
+  },
+  "findSetting": {
+    "message": "Buscar un ajuste"
+  },
+  "settingsCount": {
+    "message": "$1 de $2 ajustes"
+  },
+  "noMatchingSettings": {
+    "message": "No hay ajustes coincidentes"
+  },
+  "changed": {
+    "message": "Modificado"
+  },
+  "excludedSites": {
+    "message": "Sitios excluidos"
+  },
+  "protectionsOn": {
+    "message": "$1 de $2 protecciones activadas"
+  },
+  "onForSite": {
+    "message": "Activado para $1"
+  },
+  "usedMs": {
+    "message": "Usó $1 ms en esta página"
+  },
+  "errNotBackup": {
+    "message": "ese archivo no es una copia de seguridad de configuración"
+  },
+  "errWrongBackup": {
+    "message": "ese archivo no es una copia de seguridad para esta extensión"
+  }
+}

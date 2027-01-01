@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Reklam ve İzleyici Engelleyici"
+  },
+  "extDescription": {
+    "message": "Reklamları, izleyicileri, reklam açılır pencerelerini ve zararlı siteleri engeller, kalan reklam kutularını gizler ve izleme kodlarını temizler. uBlock Origin listelerini kullanır."
+  },
+  "opt_ads": {
+    "message": "Reklamları engelle"
+  },
+  "opt_trackers": {
+    "message": "İzleyicileri engelle"
+  },
+  "opt_popups": {
+    "message": "Reklam açılır pencerelerini kapat"
+  },
+  "opt_popupPairs": {
+    "message": "Tam ana bilgisayar çiftleri için açılır pencereleri açık tut, satır başına bir: portal.example > login.example (maks. 500). Ağ kuralları geçerli olmaya devam eder."
+  },
+  "opt_badware": {
+    "message": "Kötü amaçlı yazılım ve dolandırıcılıkla bilinen siteleri engelle"
+  },
+  "opt_cosmetic": {
+    "message": "Kalan reklam kutularını gizle"
+  },
+  "opt_params": {
+    "message": "Adreslerden izleme parametrelerini temizle"
+  },
+  "opt_scriptlets": {
+    "message": "Gereken sitelerde reklam komut dosyalarını etkisizleştir"
+  },
+  "opt_gpc": {
+    "message": "Global Privacy Control gönder (sayfaları biraz yavaşlatır)"
+  },
+  "opt_blockEmbedded": {
+    "message": "Bu alan adlarına yönelik üçüncü taraf isteklerini engelle, doğrudan ziyaretleri değil (satır başına bir alan adı, alt alan adları dahil, maks. 500)"
+  },
+  "opt_quietSites": {
+    "message": "Sessiz siteler: bu alan adlarının istediği üçüncü taraf komut dosyalarını, çerçeveleri ve ping'leri engelle (satır başına bir, alt alan adları dahil, maks. 500)"
+  },
+  "onLabel": {
+    "message": "Açık"
+  },
+  "reloadTab": {
+    "message": "Uygulamak için sekmeyi yeniden yükle"
+  },
+  "presetsAndBackup": {
+    "message": "Ön ayarlar ve yedekleme"
+  },
+  "turnEverythingOn": {
+    "message": "Tümünü aç"
+  },
+  "restoreDefaults": {
+    "message": "Varsayılanları geri yükle"
+  },
+  "exportSettings": {
+    "message": "Ayarları dışa aktar"
+  },
+  "importSettings": {
+    "message": "Ayarları içe aktar"
+  },
+  "backupFileLabel": {
+    "message": "Ayar yedek dosyası"
+  },
+  "errActionFailed": {
+    "message": "Bu çalışmadı: $1"
+  },
+  "errNoAnswer": {
+    "message": "uzantı yanıt vermedi"
+  },
+  "remove": {
+    "message": "Kaldır"
+  },
+  "removeEntry": {
+    "message": "Bir girişi kaldır"
+  },
+  "errSiteAccessRefused": {
+    "message": "Site erişimine izin verilmediği için bu kapalı kalır."
+  },
+  "noSiteAccessWarning": {
+    "message": "Açık, ancak site erişimi olmadan hiçbir şey yapmaz."
+  },
+  "allowSiteAccess": {
+    "message": "Site erişimine izin ver"
+  },
+  "findSetting": {
+    "message": "Ayar bul"
+  },
+  "settingsCount": {
+    "message": "$2 ayardan $1 tanesi"
+  },
+  "noMatchingSettings": {
+    "message": "Eşleşen ayar yok"
+  },
+  "changed": {
+    "message": "Değiştirildi"
+  },
+  "excludedSites": {
+    "message": "Hariç tutulan siteler"
+  },
+  "protectionsOn": {
+    "message": "$2 korumadan $1 tanesi açık"
+  },
+  "onForSite": {
+    "message": "$1 için açık"
+  },
+  "usedMs": {
+    "message": "Bu sayfada $1 ms kullanıldı"
+  },
+  "errNotBackup": {
+    "message": "bu dosya bir ayar yedeği değil"
+  },
+  "errWrongBackup": {
+    "message": "bu dosya bu uzantı için bir yedek değil"
+  }
+}

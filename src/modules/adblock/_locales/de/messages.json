@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Werbe- & Tracker-Blocker"
+  },
+  "extDescription": {
+    "message": "Blockiert Werbung, Tracker, Werbe-Pop-ups und Malware-Seiten, blendet übrige Werbeflächen aus und entfernt Tracking-Codes. Verwendet die uBlock Origin-Listen."
+  },
+  "opt_ads": {
+    "message": "Werbung blockieren"
+  },
+  "opt_trackers": {
+    "message": "Tracker blockieren"
+  },
+  "opt_popups": {
+    "message": "Werbe-Pop-ups schließen"
+  },
+  "opt_popupPairs": {
+    "message": "Pop-ups für genaue Host-Paare offen lassen, eines pro Zeile: portal.example > login.example (max. 500). Netzwerkregeln gelten weiterhin."
+  },
+  "opt_badware": {
+    "message": "Seiten blockieren, die für Malware und Betrug bekannt sind"
+  },
+  "opt_cosmetic": {
+    "message": "Übrige Werbeflächen ausblenden"
+  },
+  "opt_params": {
+    "message": "Tracking-Parameter aus Adressen entfernen"
+  },
+  "opt_scriptlets": {
+    "message": "Werbeskripte auf benötigten Seiten neutralisieren"
+  },
+  "opt_gpc": {
+    "message": "Global Privacy Control senden (macht Seiten etwas langsamer)"
+  },
+  "opt_blockEmbedded": {
+    "message": "Drittanbieter-Anfragen an diese Domains blockieren, keine direkten Besuche (eine Domain pro Zeile, inkl. Subdomains, max. 500)"
+  },
+  "opt_quietSites": {
+    "message": "Ruhige Seiten: Drittanbieter-Skripte, -Frames und -Pings dieser Domains blockieren (eine pro Zeile, inkl. Subdomains, max. 500)"
+  },
+  "onLabel": {
+    "message": "Ein"
+  },
+  "reloadTab": {
+    "message": "Tab neu laden, um anzuwenden"
+  },
+  "presetsAndBackup": {
+    "message": "Voreinstellungen & Sicherung"
+  },
+  "turnEverythingOn": {
+    "message": "Alles einschalten"
+  },
+  "restoreDefaults": {
+    "message": "Standard wiederherstellen"
+  },
+  "exportSettings": {
+    "message": "Einstellungen exportieren"
+  },
+  "importSettings": {
+    "message": "Einstellungen importieren"
+  },
+  "backupFileLabel": {
+    "message": "Sicherungsdatei für Einstellungen"
+  },
+  "errActionFailed": {
+    "message": "Das hat nicht funktioniert: $1"
+  },
+  "errNoAnswer": {
+    "message": "die Erweiterung hat nicht geantwortet"
+  },
+  "remove": {
+    "message": "Entfernen"
+  },
+  "removeEntry": {
+    "message": "Eintrag entfernen"
+  },
+  "errSiteAccessRefused": {
+    "message": "Der Seitenzugriff wurde nicht erlaubt, daher bleibt dies ausgeschaltet."
+  },
+  "noSiteAccessWarning": {
+    "message": "Eingeschaltet, aber ohne Seitenzugriff passiert nichts."
+  },
+  "allowSiteAccess": {
+    "message": "Seitenzugriff erlauben"
+  },
+  "findSetting": {
+    "message": "Einstellung suchen"
+  },
+  "settingsCount": {
+    "message": "$1 von $2 Einstellungen"
+  },
+  "noMatchingSettings": {
+    "message": "Keine passenden Einstellungen"
+  },
+  "changed": {
+    "message": "Geändert"
+  },
+  "excludedSites": {
+    "message": "Ausgeschlossene Seiten"
+  },
+  "protectionsOn": {
+    "message": "$1 von $2 Schutzmaßnahmen aktiv"
+  },
+  "onForSite": {
+    "message": "Aktiv für $1"
+  },
+  "usedMs": {
+    "message": "$1 ms auf dieser Seite verwendet"
+  },
+  "errNotBackup": {
+    "message": "diese Datei ist keine Einstellungssicherung"
+  },
+  "errWrongBackup": {
+    "message": "diese Datei ist keine Sicherung für diese Erweiterung"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Blocco annunci e tracker"
+  },
+  "extDescription": {
+    "message": "Blocca annunci, tracker, pop-up pubblicitari e siti malevoli, nasconde i riquadri pubblicitari residui e rimuove i codici di tracciamento. Usa le liste di uBlock Origin."
+  },
+  "opt_ads": {
+    "message": "Blocca annunci"
+  },
+  "opt_trackers": {
+    "message": "Blocca tracker"
+  },
+  "opt_popups": {
+    "message": "Chiudi pop-up pubblicitari"
+  },
+  "opt_popupPairs": {
+    "message": "Mantieni aperti i pop-up per coppie di host esatte, una per riga: portal.example > login.example (max 500). Le regole di rete restano valide."
+  },
+  "opt_badware": {
+    "message": "Blocca siti noti per malware e truffe"
+  },
+  "opt_cosmetic": {
+    "message": "Nascondi riquadri pubblicitari residui"
+  },
+  "opt_params": {
+    "message": "Rimuovi parametri di tracciamento dagli indirizzi"
+  },
+  "opt_scriptlets": {
+    "message": "Neutralizza gli script pubblicitari nei siti che lo richiedono"
+  },
+  "opt_gpc": {
+    "message": "Invia Global Privacy Control (rallenta leggermente le pagine)"
+  },
+  "opt_blockEmbedded": {
+    "message": "Blocca richieste di terze parti verso questi domini, non le visite dirette (un dominio per riga, sottodomini inclusi, max 500)"
+  },
+  "opt_quietSites": {
+    "message": "Siti silenziosi: blocca script, frame e ping di terze parti richiesti da questi domini (uno per riga, sottodomini inclusi, max 500)"
+  },
+  "onLabel": {
+    "message": "Attivo"
+  },
+  "reloadTab": {
+    "message": "Ricarica scheda per applicare"
+  },
+  "presetsAndBackup": {
+    "message": "Preimpostazioni e backup"
+  },
+  "turnEverythingOn": {
+    "message": "Attiva tutto"
+  },
+  "restoreDefaults": {
+    "message": "Ripristina predefiniti"
+  },
+  "exportSettings": {
+    "message": "Esporta impostazioni"
+  },
+  "importSettings": {
+    "message": "Importa impostazioni"
+  },
+  "backupFileLabel": {
+    "message": "File di backup delle impostazioni"
+  },
+  "errActionFailed": {
+    "message": "Non ha funzionato: $1"
+  },
+  "errNoAnswer": {
+    "message": "l'estensione non ha risposto"
+  },
+  "remove": {
+    "message": "Rimuovi"
+  },
+  "removeEntry": {
+    "message": "Rimuovi una voce"
+  },
+  "errSiteAccessRefused": {
+    "message": "L'accesso al sito non è stato consentito, quindi resta disattivato."
+  },
+  "noSiteAccessWarning": {
+    "message": "Attivo, ma senza accesso al sito non fa nulla."
+  },
+  "allowSiteAccess": {
+    "message": "Consenti accesso al sito"
+  },
+  "findSetting": {
+    "message": "Trova un'impostazione"
+  },
+  "settingsCount": {
+    "message": "$1 di $2 impostazioni"
+  },
+  "noMatchingSettings": {
+    "message": "Nessuna impostazione corrispondente"
+  },
+  "changed": {
+    "message": "Modificate"
+  },
+  "excludedSites": {
+    "message": "Siti esclusi"
+  },
+  "protectionsOn": {
+    "message": "$1 di $2 protezioni attive"
+  },
+  "onForSite": {
+    "message": "Attivo per $1"
+  },
+  "usedMs": {
+    "message": "Usati $1 ms su questa pagina"
+  },
+  "errNotBackup": {
+    "message": "quel file non è un backup delle impostazioni"
+  },
+  "errWrongBackup": {
+    "message": "quel file non è un backup per questa estensione"
+  }
+}

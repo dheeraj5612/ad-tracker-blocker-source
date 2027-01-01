@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "廣告與追蹤器封鎖器"
+  },
+  "extDescription": {
+    "message": "封鎖廣告、追蹤器、廣告彈出視窗和惡意網站，隱藏殘留廣告框並移除追蹤參數。使用 uBlock Origin 規則清單。"
+  },
+  "opt_ads": {
+    "message": "封鎖廣告"
+  },
+  "opt_trackers": {
+    "message": "封鎖追蹤器"
+  },
+  "opt_popups": {
+    "message": "關閉廣告彈出視窗"
+  },
+  "opt_popupPairs": {
+    "message": "為精確的主機對保留彈出視窗，每行一對：portal.example > login.example（最多 500 對）。網路規則仍然適用。"
+  },
+  "opt_badware": {
+    "message": "封鎖已知的惡意軟體和詐騙網站"
+  },
+  "opt_cosmetic": {
+    "message": "隱藏殘留廣告框"
+  },
+  "opt_params": {
+    "message": "移除網址中的追蹤參數"
+  },
+  "opt_scriptlets": {
+    "message": "在需要的網站上中和廣告指令碼"
+  },
+  "opt_gpc": {
+    "message": "傳送 Global Privacy Control（會使頁面稍慢）"
+  },
+  "opt_blockEmbedded": {
+    "message": "封鎖對這些網域的第三方請求，但不封鎖直接造訪（每行一個網域，包含子網域，最多 500 個）"
+  },
+  "opt_quietSites": {
+    "message": "靜音網站：封鎖這些網域請求的第三方指令碼、框架和 ping（每行一個網域，包含子網域，最多 500 個）"
+  },
+  "onLabel": {
+    "message": "開啟"
+  },
+  "reloadTab": {
+    "message": "重新載入分頁以套用"
+  },
+  "presetsAndBackup": {
+    "message": "預設與備份"
+  },
+  "turnEverythingOn": {
+    "message": "全部開啟"
+  },
+  "restoreDefaults": {
+    "message": "還原預設值"
+  },
+  "exportSettings": {
+    "message": "匯出設定"
+  },
+  "importSettings": {
+    "message": "匯入設定"
+  },
+  "backupFileLabel": {
+    "message": "設定備份檔案"
+  },
+  "errActionFailed": {
+    "message": "操作失敗：$1"
+  },
+  "errNoAnswer": {
+    "message": "擴充功能未回應"
+  },
+  "remove": {
+    "message": "移除"
+  },
+  "removeEntry": {
+    "message": "移除項目"
+  },
+  "errSiteAccessRefused": {
+    "message": "未允許存取網站，因此此選項保持關閉。"
+  },
+  "noSiteAccessWarning": {
+    "message": "已開啟，但沒有網站存取權限則不起作用。"
+  },
+  "allowSiteAccess": {
+    "message": "允許網站存取"
+  },
+  "findSetting": {
+    "message": "搜尋設定"
+  },
+  "settingsCount": {
+    "message": "$1 / $2 項設定"
+  },
+  "noMatchingSettings": {
+    "message": "沒有符合的設定"
+  },
+  "changed": {
+    "message": "已變更"
+  },
+  "excludedSites": {
+    "message": "排除的網站"
+  },
+  "protectionsOn": {
+    "message": "已開啟 $1 / $2 項保護"
+  },
+  "onForSite": {
+    "message": "在 $1 上開啟"
+  },
+  "usedMs": {
+    "message": "在此頁面使用了 $1 ms"
+  },
+  "errNotBackup": {
+    "message": "該檔案不是設定備份"
+  },
+  "errWrongBackup": {
+    "message": "該檔案不是此擴充功能的備份"
+  }
+}

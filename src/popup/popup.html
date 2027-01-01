@@ -31,14 +31,14 @@ details select{flex:1;min-width:0}
 .tools{display:flex;flex-wrap:wrap;gap:8px;padding-top:6px}.tools button{flex:1 1 140px}
 @media(forced-colors:active){[role=switch]{appearance:auto;width:18px!important;height:18px!important}[role=switch]::before{content:none}}
 </style>
-<header><img id="icon" alt="" width="24" height="24" hidden><h1 id="name"></h1><label><input type="checkbox" role="switch" id="on">On</label></header>
+<header><img id="icon" alt="" width="24" height="24" hidden><h1 id="name"></h1><label><input type="checkbox" role="switch" id="on"><span data-i18n="onLabel">On</span></label></header>
 <p id="err" role="alert" hidden></p>
 <main>
 <section><p class="dim" id="desc"></p></section>
 <section id="cmds" hidden></section>
-<section id="here" hidden><label class="opt"><span id="host"></span><input type="checkbox" role="switch" id="site"></label><p class="dim" id="ms"></p><button id="reload" hidden>Reload tab to apply</button></section>
+<section id="here" hidden><label class="opt"><span id="host"></span><input type="checkbox" role="switch" id="site"></label><p class="dim" id="ms"></p><button id="reload" hidden data-i18n="reloadTab">Reload tab to apply</button></section>
 <section id="excluded" hidden></section>
 <section id="opts" hidden></section>
-<section id="tools" hidden><p class="dim" id="summary" role="status"></p><details><summary>Presets and backup</summary><div class="tools"><button id="all">Turn everything on</button><button id="defaults">Restore defaults</button><button id="export">Export settings</button><button id="import">Import settings</button></div><input type="file" id="file" accept="application/json,.json" aria-label="Settings backup file" hidden></details></section>
+<section id="tools" hidden><p class="dim" id="summary" role="status"></p><details><summary data-i18n="presetsAndBackup">Presets and backup</summary><div class="tools"><button id="all" data-i18n="turnEverythingOn">Turn everything on</button><button id="defaults" data-i18n="restoreDefaults">Restore defaults</button><button id="export" data-i18n="exportSettings">Export settings</button><button id="import" data-i18n="importSettings">Import settings</button></div><input type="file" id="file" accept="application/json,.json" aria-label="Settings backup file" data-i18n-aria-label="backupFileLabel" hidden></details></section>
 </main>
 <script type="module" src="popup.js"></script>

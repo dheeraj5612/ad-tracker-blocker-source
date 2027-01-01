@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "जाहिरात आणि ट्रॅकर ब्लॉकर"
+  },
+  "extDescription": {
+    "message": "जाहिराती, ट्रॅकर, जाहिरात पॉप-अप आणि मालवेअर साइट्स अवरोधित करते, उरलेले जाहिरात बॉक्स लपवते आणि ट्रॅकिंग कोड काढून टाकते. uBlock Origin याद्या वापरते."
+  },
+  "opt_ads": {
+    "message": "जाहिराती अवरोधित करा"
+  },
+  "opt_trackers": {
+    "message": "ट्रॅकर अवरोधित करा"
+  },
+  "opt_popups": {
+    "message": "जाहिरात पॉप-अप बंद करा"
+  },
+  "opt_popupPairs": {
+    "message": "अचूक होस्ट जोड्यांसाठी पॉप-अप उघडे ठेवा, प्रति ओळ एक: portal.example > login.example (कमाल 500). नेटवर्क नियम तरीही लागू होतील."
+  },
+  "opt_badware": {
+    "message": "मालवेअर आणि फसवणुकीसाठी ओळखल्या जाणाऱ्या साइट्स अवरोधित करा"
+  },
+  "opt_cosmetic": {
+    "message": "उरलेले जाहिरात बॉक्स लपवा"
+  },
+  "opt_params": {
+    "message": "पत्त्यांमधून ट्रॅकिंग पॅरामीटर्स काढा"
+  },
+  "opt_scriptlets": {
+    "message": "आवश्यक साइट्सवर जाहिरात स्क्रिप्ट निष्क्रिय करा"
+  },
+  "opt_gpc": {
+    "message": "Global Privacy Control पाठवा (पृष्ठे थोडी धीमी होतात)"
+  },
+  "opt_blockEmbedded": {
+    "message": "या डोमेनवरील तृतीय-पक्ष विनंत्या अवरोधित करा, थेट भेटी नाही (प्रति ओळ एक डोमेन, उपडोमेनसह, कमाल 500)"
+  },
+  "opt_quietSites": {
+    "message": "शांत साइट्स: या डोमेनद्वारे विनंती केलेल्या तृतीय-पक्ष स्क्रिप्ट, फ्रेम्स आणि पिंग्स अवरोधित करा (प्रति ओळ एक, उपडोमेनसह, कमाल 500)"
+  },
+  "onLabel": {
+    "message": "चालू"
+  },
+  "reloadTab": {
+    "message": "लागू करण्यासाठी टॅब पुन्हा लोड करा"
+  },
+  "presetsAndBackup": {
+    "message": "प्रीसेट आणि बॅकअप"
+  },
+  "turnEverythingOn": {
+    "message": "सर्व चालू करा"
+  },
+  "restoreDefaults": {
+    "message": "डीफॉल्ट पुनर्संचयित करा"
+  },
+  "exportSettings": {
+    "message": "सेटिंग्ज निर्यात करा"
+  },
+  "importSettings": {
+    "message": "सेटिंग्ज आयात करा"
+  },
+  "backupFileLabel": {
+    "message": "सेटिंग्ज बॅकअप फाइल"
+  },
+  "errActionFailed": {
+    "message": "हे कार्य झाले नाही: $1"
+  },
+  "errNoAnswer": {
+    "message": "एक्स्टेंशनने प्रतिसाद दिला नाही"
+  },
+  "remove": {
+    "message": "काढा"
+  },
+  "removeEntry": {
+    "message": "नोंद काढा"
+  },
+  "errSiteAccessRefused": {
+    "message": "साइट प्रवेशास परवानगी नव्हती, त्यामुळे हे बंद राहते."
+  },
+  "noSiteAccessWarning": {
+    "message": "चालू आहे, पण साइट प्रवेशाशिवाय ते काही करत नाही."
+  },
+  "allowSiteAccess": {
+    "message": "साइट प्रवेशास परवानगी द्या"
+  },
+  "findSetting": {
+    "message": "सेटिंग शोधा"
+  },
+  "settingsCount": {
+    "message": "$2 पैकी $1 सेटिंग्ज"
+  },
+  "noMatchingSettings": {
+    "message": "जुळणाऱ्या सेटिंग्ज नाहीत"
+  },
+  "changed": {
+    "message": "बदललेले"
+  },
+  "excludedSites": {
+    "message": "वगळलेल्या साइट्स"
+  },
+  "protectionsOn": {
+    "message": "$2 पैकी $1 सुरक्षा चालू"
+  },
+  "onForSite": {
+    "message": "$1 साठी चालू"
+  },
+  "usedMs": {
+    "message": "या पृष्ठावर $1 ms वापरले"
+  },
+  "errNotBackup": {
+    "message": "ती फाइल सेटिंग्ज बॅकअप नाही"
+  },
+  "errWrongBackup": {
+    "message": "ती फाइल या एक्स्टेंशनसाठी बॅकअप नाही"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Bloker reklam i trackerów"
+  },
+  "extDescription": {
+    "message": "Blokuje reklamy, trackery, wyskakujące okna reklamowe i złośliwe witryny, ukrywa pozostałe pola reklamowe i usuwa kody śledzące. Korzysta z list uBlock Origin."
+  },
+  "opt_ads": {
+    "message": "Blokuj reklamy"
+  },
+  "opt_trackers": {
+    "message": "Blokuj trackery"
+  },
+  "opt_popups": {
+    "message": "Zamykaj wyskakujące okna reklamowe"
+  },
+  "opt_popupPairs": {
+    "message": "Pozostaw otwarte wyskakujące okna dla dokładnych par hostów, jedna na linię: portal.example > login.example (maks. 500). Reguły sieciowe nadal obowiązują."
+  },
+  "opt_badware": {
+    "message": "Blokuj witryny znane ze złośliwego oprogramowania i oszustw"
+  },
+  "opt_cosmetic": {
+    "message": "Ukryj pozostałe pola reklamowe"
+  },
+  "opt_params": {
+    "message": "Usuwaj parametry śledzące z adresów"
+  },
+  "opt_scriptlets": {
+    "message": "Neutralizuj skrypty reklamowe na wymagających tego stronach"
+  },
+  "opt_gpc": {
+    "message": "Wysyłaj Global Privacy Control (nieco spowalnia strony)"
+  },
+  "opt_blockEmbedded": {
+    "message": "Blokuj żądania stron trzecich do tych domen, ale nie bezpośrednie wizyty (jedna domena na linię, z subdomenami, maks. 500)"
+  },
+  "opt_quietSites": {
+    "message": "Ciche strony: blokuj skrypty, ramki i pingi stron trzecich żądane przez te domeny (jedna na linię, z subdomenami, maks. 500)"
+  },
+  "onLabel": {
+    "message": "Wł."
+  },
+  "reloadTab": {
+    "message": "Odśwież kartę, aby zastosować"
+  },
+  "presetsAndBackup": {
+    "message": "Ustawienia wstępne i kopia zapasowa"
+  },
+  "turnEverythingOn": {
+    "message": "Włącz wszystko"
+  },
+  "restoreDefaults": {
+    "message": "Przywróć domyślne"
+  },
+  "exportSettings": {
+    "message": "Eksportuj ustawienia"
+  },
+  "importSettings": {
+    "message": "Importuj ustawienia"
+  },
+  "backupFileLabel": {
+    "message": "Plik kopii zapasowej ustawień"
+  },
+  "errActionFailed": {
+    "message": "To się nie udało: $1"
+  },
+  "errNoAnswer": {
+    "message": "rozszerzenie nie odpowiedziało"
+  },
+  "remove": {
+    "message": "Usuń"
+  },
+  "removeEntry": {
+    "message": "Usuń wpis"
+  },
+  "errSiteAccessRefused": {
+    "message": "Nie zezwolono na dostęp do witryny, więc opcja pozostaje wyłączona."
+  },
+  "noSiteAccessWarning": {
+    "message": "Włączone, ale bez dostępu do witryny nie działa."
+  },
+  "allowSiteAccess": {
+    "message": "Zezwól na dostęp do witryny"
+  },
+  "findSetting": {
+    "message": "Znajdź ustawienie"
+  },
+  "settingsCount": {
+    "message": "$1 z $2 ustawień"
+  },
+  "noMatchingSettings": {
+    "message": "Brak pasujących ustawień"
+  },
+  "changed": {
+    "message": "Zmienione"
+  },
+  "excludedSites": {
+    "message": "Wykluczone witryny"
+  },
+  "protectionsOn": {
+    "message": "Włączono $1 z $2 ochron"
+  },
+  "onForSite": {
+    "message": "Włączono dla $1"
+  },
+  "usedMs": {
+    "message": "Zużyto $1 ms na tej stronie"
+  },
+  "errNotBackup": {
+    "message": "ten plik nie jest kopią zapasową ustawień"
+  },
+  "errWrongBackup": {
+    "message": "ten plik nie jest kopią zapasową dla tego rozszerzenia"
+  }
+}

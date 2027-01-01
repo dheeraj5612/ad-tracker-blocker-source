@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Ad & Tracker Blocker"
+  },
+  "extDescription": {
+    "message": "Blocks ads, trackers, ad pop-ups and malware sites, hides leftover ad boxes and strips tracking codes. Uses the uBlock Origin lists."
+  },
+  "opt_ads": {
+    "message": "Block ads"
+  },
+  "opt_trackers": {
+    "message": "Block trackers"
+  },
+  "opt_popups": {
+    "message": "Close ad pop-ups"
+  },
+  "opt_popupPairs": {
+    "message": "Keep pop-ups open for exact host pairs, one per line: portal.example > login.example (max 500). Network rules still apply."
+  },
+  "opt_badware": {
+    "message": "Block sites known for malware and scams"
+  },
+  "opt_cosmetic": {
+    "message": "Hide leftover ad boxes"
+  },
+  "opt_params": {
+    "message": "Strip tracking parameters from addresses"
+  },
+  "opt_scriptlets": {
+    "message": "Neutralise ad scripts on sites that need it"
+  },
+  "opt_gpc": {
+    "message": "Send Global Privacy Control (makes pages a little slower)"
+  },
+  "opt_blockEmbedded": {
+    "message": "Block third-party requests to these domains, not direct visits (one domain per line, includes subdomains, max 500)"
+  },
+  "opt_quietSites": {
+    "message": "Quiet sites: block third-party scripts, frames and pings requested by these domains (one per line, includes subdomains, max 500)"
+  },
+  "onLabel": {
+    "message": "On"
+  },
+  "reloadTab": {
+    "message": "Reload tab to apply"
+  },
+  "presetsAndBackup": {
+    "message": "Presets and backup"
+  },
+  "turnEverythingOn": {
+    "message": "Turn everything on"
+  },
+  "restoreDefaults": {
+    "message": "Restore defaults"
+  },
+  "exportSettings": {
+    "message": "Export settings"
+  },
+  "importSettings": {
+    "message": "Import settings"
+  },
+  "backupFileLabel": {
+    "message": "Settings backup file"
+  },
+  "errActionFailed": {
+    "message": "That did not work: $1"
+  },
+  "errNoAnswer": {
+    "message": "the extension did not answer"
+  },
+  "remove": {
+    "message": "Remove"
+  },
+  "removeEntry": {
+    "message": "Remove an entry"
+  },
+  "errSiteAccessRefused": {
+    "message": "Site access was not allowed, so this stays off."
+  },
+  "noSiteAccessWarning": {
+    "message": "On, but without site access it does nothing."
+  },
+  "allowSiteAccess": {
+    "message": "Allow site access"
+  },
+  "findSetting": {
+    "message": "Find a setting"
+  },
+  "settingsCount": {
+    "message": "$1 of $2 settings"
+  },
+  "noMatchingSettings": {
+    "message": "No matching settings"
+  },
+  "changed": {
+    "message": "Changed"
+  },
+  "excludedSites": {
+    "message": "Excluded sites"
+  },
+  "protectionsOn": {
+    "message": "$1 of $2 protections on"
+  },
+  "onForSite": {
+    "message": "On for $1"
+  },
+  "usedMs": {
+    "message": "Used $1 ms on this page"
+  },
+  "errNotBackup": {
+    "message": "that file is not a settings backup"
+  },
+  "errWrongBackup": {
+    "message": "that file is not a backup for this extension"
+  }
+}
