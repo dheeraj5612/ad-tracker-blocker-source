@@ -1,5 +1,6 @@
 import m from 'virtual:popup';
 import { exportSettings, parseBackup, preset, summarize } from '../core/backup.js';
+import { isRtl, t, uiLocale } from '../core/i18n.js';
 import { PENDING, coveringSite, isOn, resolveOptions, siteOf } from '../core/settings.js';
 
 const $ = (id) => document.getElementById(id);
@@ -10,11 +11,11 @@ let state = {}, opts = resolveOptions(m), loaded = false, tab, host = '';
 const say = (text = '') => { $('err').textContent = text; $('err').hidden = !text; };
 /** Every action goes through here, so a failure always shows. */
 async function attempt(fn) {
-  try { await fn(); say(); return true; } catch (e) { say(`That did not work: ${e?.message ?? e}`); return false; }
+  try { await fn(); say(); return true; } catch (e) { say(t('errActionFailed', 'That did not work: $1', e?.message ?? e)); return false; }
 }
 async function send(msg) {
   const r = await chrome.runtime.sendMessage(msg);
-  if (!r?.ok) throw new Error(r?.error ?? 'the extension did not answer');
+  if (!r?.ok) throw new Error(r?.error ?? t('errNoAnswer', 'the extension did not answer'));
 }
 
 const locked = (fn) => navigator.locks.request('settings', fn);
@@ -65,7 +66,7 @@ function typed(o, input, get, put) {
 // Only materialize the picker when opened, even for very long lists.
 function removal(label, values, remove) {
   const summary = el('summary'), picker = el('select', { ariaLabel: label });
-  const button = el('button', { textContent: 'Remove', onclick: () => {
+  const button = el('button', { textContent: t('remove', 'Remove'), onclick: () => {
     const value = picker.value;
     change(() => remove(value));
   } });
@@ -95,7 +96,7 @@ function field(o) {
   } else if (o.type === 'list') {
     const input = el('textarea', { rows: 3 });
     parts = typed(o, input, () => input.value.split('\n').map((s) => s.trim()).filter(Boolean), (v) => { input.value = v.join('\n'); });
-    parts.after.push(removal('Remove an entry', () => opts[o.key], v => {
+    parts.after.push(removal(t('removeEntry', 'Remove an entry'), () => opts[o.key], v => {
       const i = opts[o.key].indexOf(v);
       if (i >= 0) opts[o.key].splice(i, 1);
     }));
@@ -105,15 +106,15 @@ function field(o) {
   }
   // Not wrapped in the label: a select's choices and a list's lines would become part of its name.
   parts[0].id = `opt-${o.key}`;
-  return el('div', {}, el('div', { className: 'opt' }, el('label', { textContent: o.label, htmlFor: parts[0].id }), ...parts), ...(parts.after ?? []));
+  return el('div', {}, el('div', { className: 'opt' }, el('label', { textContent: t(`opt_${o.key}`, o.label), htmlFor: parts[0].id }), ...parts), ...(parts.after ?? []));
 }
 function bool(o) {
   const origins = (m.scripts ?? []).filter((s) => s.optional && s.when === o.key).flatMap((s) => s.matches);
-  const refused = 'Site access was not allowed, so this stays off.';
+  const refused = t('errSiteAccessRefused', 'Site access was not allowed, so this stays off.');
   // Ask first, still inside the click. The setting is saved meanwhile, because the browser's prompt can close this popup.
   const request = () => (origins.length ? chrome.permissions.request({ origins }) : Promise.resolve(true));
   const turnOn = async () => {
-    const asked = request().then((ok) => (ok ? '' : refused), (e) => `That did not work: ${e.message}`);
+    const asked = request().then((ok) => (ok ? '' : refused), (e) => t('errActionFailed', 'That did not work: $1', e.message));
     await change(() => { opts[o.key] = true; });
     const problem = await asked;
     if (problem) { await change(() => { opts[o.key] = false; }); render(); say(problem); }
@@ -123,7 +124,7 @@ function bool(o) {
   const parts = [input];
   if (origins.length) {
     // On, but the access was refused while the popup was closed, or taken back later in the browser's settings.
-    const lost = el('div', { hidden: true }, el('p', { className: 'bad', textContent: 'On, but without site access it does nothing.' }), el('button', { textContent: 'Allow site access', onclick: turnOn }));
+    const lost = el('div', { hidden: true }, el('p', { className: 'bad', textContent: t('noSiteAccessWarning', 'On, but without site access it does nothing.') }), el('button', { textContent: t('allowSiteAccess', 'Allow site access'), onclick: turnOn }));
     renders.push(async () => { lost.hidden = !opts[o.key] || await chrome.permissions.contains({ origins }); });
     parts.after = [lost];
   }
@@ -133,10 +134,10 @@ function bool(o) {
 // Index static labels once, never the user's saved values. The query and
 // changed-only view are discarded with this popup.
 function searchable(options, rows) {
-  const query = el('input', { type: 'search', placeholder: 'Find a setting', ariaLabel: 'Find a setting', autocomplete: 'off' });
+  const query = el('input', { type: 'search', placeholder: t('findSetting', 'Find a setting'), ariaLabel: t('findSetting', 'Find a setting'), autocomplete: 'off' });
   const changed = el('input', { type: 'checkbox' });
   const count = el('p', { role: 'status', className: 'dim' });
-  const labels = options.map(o => [o.label, ...o.choices ?? []].join(' ').toLowerCase());
+  const labels = options.map(o => [t(`opt_${o.key}`, o.label), ...o.choices ?? []].join(' ').toLowerCase());
   const filter = () => {
     const terms = query.value.trim().toLowerCase().split(/\s+/);
     let shown = 0;
@@ -146,21 +147,34 @@ function searchable(options, rows) {
       rows[i].hidden = same || !terms.every(t => labels[i].includes(t));
       if (!rows[i].hidden) shown++;
     });
-    count.textContent = shown === rows.length ? '' : shown ? shown + ' of ' + rows.length + ' settings' : 'No matching settings';
+    count.textContent = shown === rows.length ? '' : shown ? t('settingsCount', '$1 of $2 settings', [shown, rows.length]) : t('noMatchingSettings', 'No matching settings');
   };
   query.oninput = changed.onchange = filter;
   renders.push(filter);
-  return el('div', {}, el('div', { className: 'find' }, query, el('label', {}, changed, 'Changed')), count);
+  return el('div', {}, el('div', { className: 'find' }, query, el('label', {}, changed, t('changed', 'Changed'))), count);
+}
+
+function localizeStatic() {
+  const lang = uiLocale();
+  document.documentElement.lang = lang;
+  document.documentElement.dir = isRtl(lang) ? 'rtl' : 'ltr';
+  for (const node of document.querySelectorAll('[data-i18n]')) {
+    node.textContent = t(node.dataset.i18n, node.textContent);
+  }
+  for (const node of document.querySelectorAll('[data-i18n-aria-label]')) {
+    node.setAttribute('aria-label', t(node.dataset.i18nAriaLabel, node.getAttribute('aria-label') ?? ''));
+  }
 }
 
 function build() {
-  document.title = $('name').textContent = m.name;
-  $('desc').textContent = m.description;
+  localizeStatic();
+  document.title = $('name').textContent = t('extName', m.name);
+  $('desc').textContent = t('extDescription', m.description);
   const icon = chrome.runtime.getManifest().icons?.[48];
   if (icon) { $('icon').src = `/${icon}`; $('icon').hidden = false; }
   $('on').onchange = (e) => { const on = e.target.checked; change(() => { state.on = on; }); };
   renders.push(() => { $('on').checked = isOn(state); });
-  const exclusions = removal('Excluded sites', () => state.off ?? [], v => {
+  const exclusions = removal(t('excludedSites', 'Excluded sites'), () => state.off ?? [], v => {
     state.off = (state.off ?? []).filter(h => h !== v);
   });
   $('excluded').append(exclusions);
@@ -202,7 +216,7 @@ function buildTools() {
   };
   renders.push(() => {
     const { on, total } = summarize(m, opts);
-    $('summary').textContent = `${on} of ${total} protections on`;
+    $('summary').textContent = t('protectionsOn', '$1 of $2 protections on', [on, total]);
   });
 }
 async function buildSite() {
@@ -218,7 +232,7 @@ async function buildSite() {
   $('reload').onclick = () => attempt(async () => { await chrome.tabs.reload(tab.id); window.close(); });
   renders.push(() => {
     const off = coveringSite(state, host);
-    $('host').textContent = `On for ${off ?? siteOf(host)}`;
+    $('host').textContent = t('onForSite', 'On for $1', off ?? siteOf(host));
     $('site').checked = !off;
     $('site').disabled = !isOn(state);
   });
@@ -236,5 +250,5 @@ await attempt(async () => {
 // Cost on this page: content scripts write performance measures, so this is free until the popup opens.
 if (host && m.scripts) try {
   const [{ result }] = await chrome.scripting.executeScript({ target: { tabId: tab.id }, args: [`edgekit:${m.id}`], func: (n) => performance.getEntriesByName(n, 'measure').map((e) => e.duration) });
-  if (result.length) $('ms').textContent = `Used ${result.reduce((a, b) => a + b, 0).toFixed(1)} ms on this page`;
+  if (result.length) $('ms').textContent = t('usedMs', 'Used $1 ms on this page', result.reduce((a, b) => a + b, 0).toFixed(1));
 } catch {}

@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "ตัวบล็อกโฆษณาและตัวติดตาม"
+  },
+  "extDescription": {
+    "message": "บล็อกโฆษณา ตัวติดตาม ป๊อปอัปโฆษณา และเว็บไซต์มัลแวร์ ซ่อนกล่องโฆษณาที่เหลือ และลบรหัสติดตาม ใช้รายการ uBlock Origin"
+  },
+  "opt_ads": {
+    "message": "บล็อกโฆษณา"
+  },
+  "opt_trackers": {
+    "message": "บล็อกตัวติดตาม"
+  },
+  "opt_popups": {
+    "message": "ปิดป๊อปอัปโฆษณา"
+  },
+  "opt_popupPairs": {
+    "message": "เปิดป๊อปอัปค้างไว้สำหรับคู่โฮสต์ที่ตรงกัน หนึ่งคู่ต่อบรรทัด: portal.example > login.example (สูงสุด 500) กฎเครือข่ายยังคงมีผล"
+  },
+  "opt_badware": {
+    "message": "บล็อกเว็บไซต์ที่รู้จักว่าเป็นมัลแวร์และการหลอกลวง"
+  },
+  "opt_cosmetic": {
+    "message": "ซ่อนกล่องโฆษณาที่เหลือ"
+  },
+  "opt_params": {
+    "message": "ลบพารามิเตอร์ติดตามออกจากที่อยู่"
+  },
+  "opt_scriptlets": {
+    "message": "ทำให้สคริปต์โฆษณาเป็นกลางบนเว็บไซต์ที่จำเป็น"
+  },
+  "opt_gpc": {
+    "message": "ส่ง Global Privacy Control (ทำให้หน้าเว็บช้าลงเล็กน้อย)"
+  },
+  "opt_blockEmbedded": {
+    "message": "บล็อกคำขอจากบุคคลที่สามไปยังโดเมนเหล่านี้ ไม่ใช่การเข้าชมโดยตรง (หนึ่งโดเมนต่อบรรทัด รวมโดเมนย่อย สูงสุด 500)"
+  },
+  "opt_quietSites": {
+    "message": "เว็บไซต์เงียบ: บล็อกสคริปต์ เฟรม และ ping จากบุคคลที่สามที่ร้องขอโดยโดเมนเหล่านี้ (หนึ่งรายการต่อบรรทัด รวมโดเมนย่อย สูงสุด 500)"
+  },
+  "onLabel": {
+    "message": "เปิด"
+  },
+  "reloadTab": {
+    "message": "โหลดแท็บใหม่เพื่อนำไปใช้"
+  },
+  "presetsAndBackup": {
+    "message": "ค่าที่ตั้งไว้และการสำรองข้อมูล"
+  },
+  "turnEverythingOn": {
+    "message": "เปิดทั้งหมด"
+  },
+  "restoreDefaults": {
+    "message": "คืนค่าเริ่มต้น"
+  },
+  "exportSettings": {
+    "message": "ส่งออกการตั้งค่า"
+  },
+  "importSettings": {
+    "message": "นำเข้าการตั้งค่า"
+  },
+  "backupFileLabel": {
+    "message": "ไฟล์สำรองการตั้งค่า"
+  },
+  "errActionFailed": {
+    "message": "ไม่สำเร็จ: $1"
+  },
+  "errNoAnswer": {
+    "message": "ส่วนขยายไม่ตอบสนอง"
+  },
+  "remove": {
+    "message": "ลบ"
+  },
+  "removeEntry": {
+    "message": "ลบรายการ"
+  },
+  "errSiteAccessRefused": {
+    "message": "ไม่ได้รับอนุญาตให้เข้าถึงเว็บไซต์ ดังนั้นตัวเลือกนี้จึงปิดอยู่"
+  },
+  "noSiteAccessWarning": {
+    "message": "เปิดอยู่ แต่หากไม่มีสิทธิ์เข้าถึงเว็บไซต์จะไม่ทำงาน"
+  },
+  "allowSiteAccess": {
+    "message": "อนุญาตการเข้าถึงเว็บไซต์"
+  },
+  "findSetting": {
+    "message": "ค้นหาการตั้งค่า"
+  },
+  "settingsCount": {
+    "message": "$1 จาก $2 การตั้งค่า"
+  },
+  "noMatchingSettings": {
+    "message": "ไม่มีการตั้งค่าที่ตรงกัน"
+  },
+  "changed": {
+    "message": "เปลี่ยนแปลงแล้ว"
+  },
+  "excludedSites": {
+    "message": "เว็บไซต์ที่ยกเว้น"
+  },
+  "protectionsOn": {
+    "message": "เปิดการป้องกัน $1 จาก $2 รายการ"
+  },
+  "onForSite": {
+    "message": "เปิดสำหรับ $1"
+  },
+  "usedMs": {
+    "message": "ใช้ $1 ms ในหน้านี้"
+  },
+  "errNotBackup": {
+    "message": "ไฟล์นั้นไม่ใช่ไฟล์สำรองการตั้งค่า"
+  },
+  "errWrongBackup": {
+    "message": "ไฟล์นั้นไม่ใช่ไฟล์สำรองสำหรับส่วนขยายนี้"
+  }
+}

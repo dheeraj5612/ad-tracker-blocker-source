@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "مسدودکننده تبلیغات و ردیاب"
+  },
+  "extDescription": {
+    "message": "تبلیغات، ردیاب‌ها، پنجره‌های بازشو و سایت‌های مخرب را مسدود می‌کند، کادرهای تبلیغاتی باقی‌مانده را پنهان کرده و کدهای ردیابی را حذف می‌کند. از فهرست‌های uBlock Origin استفاده می‌کند."
+  },
+  "opt_ads": {
+    "message": "مسدود کردن تبلیغات"
+  },
+  "opt_trackers": {
+    "message": "مسدود کردن ردیاب‌ها"
+  },
+  "opt_popups": {
+    "message": "بستن پنجره‌های بازشو تبلیغاتی"
+  },
+  "opt_popupPairs": {
+    "message": "باز نگه داشتن پنجره‌های بازشو برای جفت میزبان‌های دقیق، یک مورد در هر خط: portal.example > login.example (حداکثر ۵۰۰). قوانین شبکه همچنان اعمال می‌شوند."
+  },
+  "opt_badware": {
+    "message": "مسدود کردن سایت‌های شناخته‌شده برای بدافزار و کلاهبرداری"
+  },
+  "opt_cosmetic": {
+    "message": "پنهان کردن کادرهای تبلیغاتی باقی‌مانده"
+  },
+  "opt_params": {
+    "message": "حذف پارامترهای ردیابی از نشانی‌ها"
+  },
+  "opt_scriptlets": {
+    "message": "خنثی‌سازی اسکریپت‌های تبلیغاتی در سایت‌های نیازمند"
+  },
+  "opt_gpc": {
+    "message": "ارسال Global Privacy Control (صفحات را کمی کندتر می‌کند)"
+  },
+  "opt_blockEmbedded": {
+    "message": "مسدود کردن درخواست‌های شخص ثالث به این دامنه‌ها، نه بازدیدهای مستقیم (یک دامنه در هر خط، شامل زیردامنه‌ها، حداکثر ۵۰۰)"
+  },
+  "opt_quietSites": {
+    "message": "سایت‌های آرام: مسدود کردن اسکریپت‌ها، فریم‌ها و پینگ‌های شخص ثالث درخواستی این دامنه‌ها (یک مورد در هر خط، شامل زیردامنه‌ها، حداکثر ۵۰۰)"
+  },
+  "onLabel": {
+    "message": "روشن"
+  },
+  "reloadTab": {
+    "message": "برای اعمال، زبانه را بازنشانی کنید"
+  },
+  "presetsAndBackup": {
+    "message": "پیش‌تنظیم‌ها و پشتیبان‌گیری"
+  },
+  "turnEverythingOn": {
+    "message": "روشن کردن همه"
+  },
+  "restoreDefaults": {
+    "message": "بازگردانی پیش‌فرض‌ها"
+  },
+  "exportSettings": {
+    "message": "خروجی گرفتن از تنظیمات"
+  },
+  "importSettings": {
+    "message": "وارد کردن تنظیمات"
+  },
+  "backupFileLabel": {
+    "message": "فایل پشتیبان تنظیمات"
+  },
+  "errActionFailed": {
+    "message": "انجام نشد: $1"
+  },
+  "errNoAnswer": {
+    "message": "افزونه پاسخ نداد"
+  },
+  "remove": {
+    "message": "حذف"
+  },
+  "removeEntry": {
+    "message": "حذف یک مورد"
+  },
+  "errSiteAccessRefused": {
+    "message": "دسترسی به سایت مجاز نشد، بنابراین خاموش می‌ماند."
+  },
+  "noSiteAccessWarning": {
+    "message": "روشن است، اما بدون دسترسی به سایت کاری انجام نمی‌دهد."
+  },
+  "allowSiteAccess": {
+    "message": "اجازه دسترسی به سایت"
+  },
+  "findSetting": {
+    "message": "یافتن تنظیم"
+  },
+  "settingsCount": {
+    "message": "$1 از $2 تنظیم"
+  },
+  "noMatchingSettings": {
+    "message": "تنظیم منطبقی یافت نشد"
+  },
+  "changed": {
+    "message": "تغییریافته"
+  },
+  "excludedSites": {
+    "message": "سایت‌های مستثنا"
+  },
+  "protectionsOn": {
+    "message": "$1 از $2 محافظت روشن"
+  },
+  "onForSite": {
+    "message": "روشن برای $1"
+  },
+  "usedMs": {
+    "message": "$1 میلی‌ثانیه در این صفحه مصرف شد"
+  },
+  "errNotBackup": {
+    "message": "این فایل یک نسخه پشتیبان تنظیمات نیست"
+  },
+  "errWrongBackup": {
+    "message": "این فایل یک نسخه پشتیبان برای این افزونه نیست"
+  }
+}

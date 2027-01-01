@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "विज्ञापन और ट्रैकर अवरोधक"
+  },
+  "extDescription": {
+    "message": "विज्ञापन, ट्रैकर, विज्ञापन पॉप-अप और मैलवेयर साइटों को रोकता है, बचे हुए विज्ञापन बॉक्स छिपाता है और ट्रैकिंग कोड हटाता है। uBlock Origin सूचियों का उपयोग करता है।"
+  },
+  "opt_ads": {
+    "message": "विज्ञापन रोकें"
+  },
+  "opt_trackers": {
+    "message": "ट्रैकर रोकें"
+  },
+  "opt_popups": {
+    "message": "विज्ञापन पॉप-अप बंद करें"
+  },
+  "opt_popupPairs": {
+    "message": "सटीक होस्ट जोड़ों के लिए पॉप-अप खुले रखें, प्रति पंक्ति एक: portal.example > login.example (अधिकतम 500)। नेटवर्क नियम फिर भी लागू होंगे।"
+  },
+  "opt_badware": {
+    "message": "मैलवेयर और घोटालों के लिए जानी जाने वाली साइटों को रोकें"
+  },
+  "opt_cosmetic": {
+    "message": "बचे हुए विज्ञापन बॉक्स छिपाएँ"
+  },
+  "opt_params": {
+    "message": "पते से ट्रैकिंग पैरामीटर हटाएँ"
+  },
+  "opt_scriptlets": {
+    "message": "आवश्यक साइटों पर विज्ञापन स्क्रिप्ट को निष्क्रिय करें"
+  },
+  "opt_gpc": {
+    "message": "Global Privacy Control भेजें (पृष्ठों को थोड़ा धीमा करता है)"
+  },
+  "opt_blockEmbedded": {
+    "message": "इन डोमेन पर तृतीय-पक्ष अनुरोध रोकें, सीधी विज़िट नहीं (प्रति पंक्ति एक डोमेन, सबडोमेन सहित, अधिकतम 500)"
+  },
+  "opt_quietSites": {
+    "message": "शांत साइटें: इन डोमेन द्वारा अनुरोधित तृतीय-पक्ष स्क्रिप्ट, फ़्रेम और पिंग रोकें (प्रति पंक्ति एक, सबडोमेन सहित, अधिकतम 500)"
+  },
+  "onLabel": {
+    "message": "चालू"
+  },
+  "reloadTab": {
+    "message": "लागू करने के लिए टैब पुनः लोड करें"
+  },
+  "presetsAndBackup": {
+    "message": "प्रीसेट और बैकअप"
+  },
+  "turnEverythingOn": {
+    "message": "सब कुछ चालू करें"
+  },
+  "restoreDefaults": {
+    "message": "डिफ़ॉल्ट पुनर्स्थापित करें"
+  },
+  "exportSettings": {
+    "message": "सेटिंग्स निर्यात करें"
+  },
+  "importSettings": {
+    "message": "सेटिंग्स आयात करें"
+  },
+  "backupFileLabel": {
+    "message": "सेटिंग्स बैकअप फ़ाइल"
+  },
+  "errActionFailed": {
+    "message": "यह काम नहीं किया: $1"
+  },
+  "errNoAnswer": {
+    "message": "एक्सटेंशन ने उत्तर नहीं दिया"
+  },
+  "remove": {
+    "message": "हटाएँ"
+  },
+  "removeEntry": {
+    "message": "एक प्रविष्टि हटाएँ"
+  },
+  "errSiteAccessRefused": {
+    "message": "साइट एक्सेस की अनुमति नहीं दी गई, इसलिए यह बंद रहता है।"
+  },
+  "noSiteAccessWarning": {
+    "message": "चालू है, लेकिन साइट एक्सेस के बिना यह कुछ नहीं करता।"
+  },
+  "allowSiteAccess": {
+    "message": "साइट एक्सेस की अनुमति दें"
+  },
+  "findSetting": {
+    "message": "सेटिंग खोजें"
+  },
+  "settingsCount": {
+    "message": "$2 में से $1 सेटिंग्स"
+  },
+  "noMatchingSettings": {
+    "message": "कोई मेल खाने वाली सेटिंग नहीं"
+  },
+  "changed": {
+    "message": "बदला गया"
+  },
+  "excludedSites": {
+    "message": "बहिष्कृत साइटें"
+  },
+  "protectionsOn": {
+    "message": "$2 में से $1 सुरक्षा चालू"
+  },
+  "onForSite": {
+    "message": "$1 के लिए चालू"
+  },
+  "usedMs": {
+    "message": "इस पृष्ठ पर $1 ms का उपयोग किया"
+  },
+  "errNotBackup": {
+    "message": "वह फ़ाइल सेटिंग्स बैकअप नहीं है"
+  },
+  "errWrongBackup": {
+    "message": "वह फ़ाइल इस एक्सटेंशन के लिए बैकअप नहीं है"
+  }
+}

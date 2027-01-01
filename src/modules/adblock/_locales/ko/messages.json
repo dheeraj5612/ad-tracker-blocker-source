@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "광고 및 추적기 차단기"
+  },
+  "extDescription": {
+    "message": "광고, 추적기, 광고 팝업 및 악성 사이트를 차단하고, 남은 광고 상자를 숨기며 추적 코드를 제거합니다. uBlock Origin 목록을 사용합니다."
+  },
+  "opt_ads": {
+    "message": "광고 차단"
+  },
+  "opt_trackers": {
+    "message": "추적기 차단"
+  },
+  "opt_popups": {
+    "message": "광고 팝업 닫기"
+  },
+  "opt_popupPairs": {
+    "message": "정확한 호스트 쌍에 대해 팝업 열기 유지(한 줄에 하나): portal.example > login.example (최대 500개). 네트워크 규칙은 계속 적용됩니다."
+  },
+  "opt_badware": {
+    "message": "멀웨어 및 사기로 알려진 사이트 차단"
+  },
+  "opt_cosmetic": {
+    "message": "남은 광고 상자 숨기기"
+  },
+  "opt_params": {
+    "message": "주소에서 추적 매개변수 제거"
+  },
+  "opt_scriptlets": {
+    "message": "필요한 사이트에서 광고 스크립트 무력화"
+  },
+  "opt_gpc": {
+    "message": "Global Privacy Control 전송(페이지가 약간 느려질 수 있음)"
+  },
+  "opt_blockEmbedded": {
+    "message": "이 도메인에 대한 타사 요청 차단(직접 방문 제외, 한 줄에 하나, 하위 도메인 포함, 최대 500개)"
+  },
+  "opt_quietSites": {
+    "message": "조용한 사이트: 이 도메인이 요청하는 타사 스크립트, 프레임 및 ping 차단(한 줄에 하나, 하위 도메인 포함, 최대 500개)"
+  },
+  "onLabel": {
+    "message": "켜짐"
+  },
+  "reloadTab": {
+    "message": "적용하려면 탭 새로고침"
+  },
+  "presetsAndBackup": {
+    "message": "프리셋 및 백업"
+  },
+  "turnEverythingOn": {
+    "message": "모두 켜기"
+  },
+  "restoreDefaults": {
+    "message": "기본값 복원"
+  },
+  "exportSettings": {
+    "message": "설정 내보내기"
+  },
+  "importSettings": {
+    "message": "설정 가져오기"
+  },
+  "backupFileLabel": {
+    "message": "설정 백업 파일"
+  },
+  "errActionFailed": {
+    "message": "작동하지 않았습니다: $1"
+  },
+  "errNoAnswer": {
+    "message": "확장 프로그램이 응답하지 않았습니다"
+  },
+  "remove": {
+    "message": "제거"
+  },
+  "removeEntry": {
+    "message": "항목 제거"
+  },
+  "errSiteAccessRefused": {
+    "message": "사이트 접근이 허용되지 않아 꺼진 상태로 유지됩니다."
+  },
+  "noSiteAccessWarning": {
+    "message": "켜져 있지만 사이트 접근 권한이 없어 작동하지 않습니다."
+  },
+  "allowSiteAccess": {
+    "message": "사이트 접근 허용"
+  },
+  "findSetting": {
+    "message": "설정 찾기"
+  },
+  "settingsCount": {
+    "message": "$2개 중 $1개 설정"
+  },
+  "noMatchingSettings": {
+    "message": "일치하는 설정 없음"
+  },
+  "changed": {
+    "message": "변경됨"
+  },
+  "excludedSites": {
+    "message": "제외된 사이트"
+  },
+  "protectionsOn": {
+    "message": "$2개 중 $1개 보호 켜짐"
+  },
+  "onForSite": {
+    "message": "$1에서 켜짐"
+  },
+  "usedMs": {
+    "message": "이 페이지에서 $1 ms 사용됨"
+  },
+  "errNotBackup": {
+    "message": "해당 파일은 설정 백업이 아닙니다"
+  },
+  "errWrongBackup": {
+    "message": "해당 파일은 이 확장 프로그램의 백업이 아닙니다"
+  }
+}

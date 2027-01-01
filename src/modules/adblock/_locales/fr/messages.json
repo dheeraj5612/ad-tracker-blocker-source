@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Bloqueur de pubs et traqueurs"
+  },
+  "extDescription": {
+    "message": "Bloque les publicités, les traqueurs, les fenêtres pop-up et les sites malveillants, masque les encarts publicitaires restants et supprime les codes de suivi. Utilise les listes uBlock Origin."
+  },
+  "opt_ads": {
+    "message": "Bloquer les publicités"
+  },
+  "opt_trackers": {
+    "message": "Bloquer les traqueurs"
+  },
+  "opt_popups": {
+    "message": "Fermer les pop-up publicitaires"
+  },
+  "opt_popupPairs": {
+    "message": "Garder les pop-up ouverts pour des paires d'hôtes exactes, une par ligne : portal.example > login.example (max. 500). Les règles réseau s'appliquent toujours."
+  },
+  "opt_badware": {
+    "message": "Bloquer les sites connus pour malwares et arnaques"
+  },
+  "opt_cosmetic": {
+    "message": "Masquer les encarts publicitaires restants"
+  },
+  "opt_params": {
+    "message": "Supprimer les paramètres de suivi des adresses"
+  },
+  "opt_scriptlets": {
+    "message": "Neutraliser les scripts publicitaires sur les sites nécessaires"
+  },
+  "opt_gpc": {
+    "message": "Envoyer Global Privacy Control (ralentit légèrement les pages)"
+  },
+  "opt_blockEmbedded": {
+    "message": "Bloquer les requêtes tierces vers ces domaines, pas les visites directes (un domaine par ligne, sous-domaines inclus, max. 500)"
+  },
+  "opt_quietSites": {
+    "message": "Sites silencieux : bloquer les scripts, cadres et pings tiers demandés par ces domaines (un par ligne, sous-domaines inclus, max. 500)"
+  },
+  "onLabel": {
+    "message": "Activé"
+  },
+  "reloadTab": {
+    "message": "Recharger l'onglet pour appliquer"
+  },
+  "presetsAndBackup": {
+    "message": "Préréglages et sauvegarde"
+  },
+  "turnEverythingOn": {
+    "message": "Tout activer"
+  },
+  "restoreDefaults": {
+    "message": "Rétablir par défaut"
+  },
+  "exportSettings": {
+    "message": "Exporter les paramètres"
+  },
+  "importSettings": {
+    "message": "Importer les paramètres"
+  },
+  "backupFileLabel": {
+    "message": "Fichier de sauvegarde des paramètres"
+  },
+  "errActionFailed": {
+    "message": "Cela n'a pas fonctionné : $1"
+  },
+  "errNoAnswer": {
+    "message": "l'extension n'a pas répondu"
+  },
+  "remove": {
+    "message": "Supprimer"
+  },
+  "removeEntry": {
+    "message": "Supprimer une entrée"
+  },
+  "errSiteAccessRefused": {
+    "message": "L'accès au site n'a pas été autorisé, cette option reste donc désactivée."
+  },
+  "noSiteAccessWarning": {
+    "message": "Activé, mais sans accès au site cela ne fait rien."
+  },
+  "allowSiteAccess": {
+    "message": "Autoriser l'accès au site"
+  },
+  "findSetting": {
+    "message": "Rechercher un paramètre"
+  },
+  "settingsCount": {
+    "message": "$1 sur $2 paramètres"
+  },
+  "noMatchingSettings": {
+    "message": "Aucun paramètre correspondant"
+  },
+  "changed": {
+    "message": "Modifié"
+  },
+  "excludedSites": {
+    "message": "Sites exclus"
+  },
+  "protectionsOn": {
+    "message": "$1 sur $2 protections actives"
+  },
+  "onForSite": {
+    "message": "Activé pour $1"
+  },
+  "usedMs": {
+    "message": "$1 ms utilisés sur cette page"
+  },
+  "errNotBackup": {
+    "message": "ce fichier n'est pas une sauvegarde de paramètres"
+  },
+  "errWrongBackup": {
+    "message": "ce fichier n'est pas une sauvegarde pour cette extension"
+  }
+}

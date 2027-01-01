@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Pemblokir Iklan & Pelacak"
+  },
+  "extDescription": {
+    "message": "Memblokir iklan, pelacak, pop-up iklan, dan situs berbahaya, menyembunyikan sisa kotak iklan, dan menghapus kode pelacakan. Menggunakan daftar uBlock Origin."
+  },
+  "opt_ads": {
+    "message": "Blokir iklan"
+  },
+  "opt_trackers": {
+    "message": "Blokir pelacak"
+  },
+  "opt_popups": {
+    "message": "Tutup pop-up iklan"
+  },
+  "opt_popupPairs": {
+    "message": "Biarkan pop-up terbuka untuk pasangan host yang tepat, satu per baris: portal.example > login.example (maks. 500). Aturan jaringan tetap berlaku."
+  },
+  "opt_badware": {
+    "message": "Blokir situs yang dikenal dengan malware dan penipuan"
+  },
+  "opt_cosmetic": {
+    "message": "Sembunyikan sisa kotak iklan"
+  },
+  "opt_params": {
+    "message": "Hapus parameter pelacakan dari alamat"
+  },
+  "opt_scriptlets": {
+    "message": "Netralkan skrip iklan pada situs yang memerlukannya"
+  },
+  "opt_gpc": {
+    "message": "Kirim Global Privacy Control (membuat halaman sedikit lebih lambat)"
+  },
+  "opt_blockEmbedded": {
+    "message": "Blokir permintaan pihak ketiga ke domain ini, bukan kunjungan langsung (satu domain per baris, termasuk subdomain, maks. 500)"
+  },
+  "opt_quietSites": {
+    "message": "Situs tenang: blokir skrip, bingkai, dan ping pihak ketiga yang diminta oleh domain ini (satu per baris, termasuk subdomain, maks. 500)"
+  },
+  "onLabel": {
+    "message": "Aktif"
+  },
+  "reloadTab": {
+    "message": "Muat ulang tab untuk menerapkan"
+  },
+  "presetsAndBackup": {
+    "message": "Preset dan cadangan"
+  },
+  "turnEverythingOn": {
+    "message": "Aktifkan semua"
+  },
+  "restoreDefaults": {
+    "message": "Pulihkan default"
+  },
+  "exportSettings": {
+    "message": "Ekspor pengaturan"
+  },
+  "importSettings": {
+    "message": "Impor pengaturan"
+  },
+  "backupFileLabel": {
+    "message": "File cadangan pengaturan"
+  },
+  "errActionFailed": {
+    "message": "Tidak berhasil: $1"
+  },
+  "errNoAnswer": {
+    "message": "ekstensi tidak merespons"
+  },
+  "remove": {
+    "message": "Hapus"
+  },
+  "removeEntry": {
+    "message": "Hapus entri"
+  },
+  "errSiteAccessRefused": {
+    "message": "Akses situs tidak diizinkan, jadi ini tetap nonaktif."
+  },
+  "noSiteAccessWarning": {
+    "message": "Aktif, tetapi tanpa akses situs tidak melakukan apa pun."
+  },
+  "allowSiteAccess": {
+    "message": "Izinkan akses situs"
+  },
+  "findSetting": {
+    "message": "Cari pengaturan"
+  },
+  "settingsCount": {
+    "message": "$1 dari $2 pengaturan"
+  },
+  "noMatchingSettings": {
+    "message": "Tidak ada pengaturan yang cocok"
+  },
+  "changed": {
+    "message": "Diubah"
+  },
+  "excludedSites": {
+    "message": "Situs yang dikecualikan"
+  },
+  "protectionsOn": {
+    "message": "$1 dari $2 perlindungan aktif"
+  },
+  "onForSite": {
+    "message": "Aktif untuk $1"
+  },
+  "usedMs": {
+    "message": "Menggunakan $1 ms di halaman ini"
+  },
+  "errNotBackup": {
+    "message": "file tersebut bukan cadangan pengaturan"
+  },
+  "errWrongBackup": {
+    "message": "file tersebut bukan cadangan untuk ekstensi ini"
+  }
+}

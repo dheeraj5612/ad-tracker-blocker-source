@@ -19,7 +19,7 @@ export async function loadModules(from = modDir) {
 }
 
 /** The manifest asks only for what this one extension uses. */
-export function manifestFor(m, version, icons) {
+export function manifestFor(m, version, icons, hasLocales = false) {
   const hosts = [...new Set([...(m.scripts ?? []).filter((s) => !s.optional).flatMap((s) => s.matches), ...(m.hosts ?? [])])];
   const optional = hosts.includes('<all_urls>') ? [] : [...new Set((m.scripts ?? []).filter((s) => s.optional).flatMap((s) => s.matches))].filter((h) => !hosts.includes(h));
   const commands = Object.fromEntries((m.commands ?? []).map((c) => [`${m.id}:${c.name}`, { description: c.label, ...(c.key && { suggested_key: { default: c.key } }) }]));
@@ -27,14 +27,16 @@ export function manifestFor(m, version, icons) {
   // activeTab lets the popup see which site it is on, for the per-site switch.
   if (m.rulesets || m.ruleBase) permissions.add('declarativeNetRequest').add('activeTab');
   if (m.menus) permissions.add('contextMenus');
+  const name = hasLocales ? '__MSG_extName__' : m.name;
+  const description = hasLocales ? '__MSG_extDescription__' : m.description;
   return {
-    manifest_version: 3, name: m.name, version, minimum_chrome_version: '130', description: m.description,
+    manifest_version: 3, ...(hasLocales && { default_locale: 'en' }), name, version, minimum_chrome_version: '130', description,
     ...(icons && { icons }),
     permissions: [...permissions],
     ...(hosts.length && { host_permissions: hosts.includes('<all_urls>') ? ['<all_urls>'] : hosts }),
     ...(optional.length && { optional_host_permissions: optional }),
     background: { service_worker: 'core/background.js', type: 'module' },
-    action: { default_popup: 'popup/popup.html', default_title: m.name, ...(icons && { default_icon: icons }) },
+    action: { default_popup: 'popup/popup.html', default_title: name, ...(icons && { default_icon: icons }) },
     ...(m.commands && { commands }),
     ...(m.omnibox && { omnibox: { keyword: m.omnibox } }),
     ...(m.rulesets && { declarative_net_request: { rule_resources: m.rulesets.map((r) => ({ id: `${m.id}.${r.id}`, enabled: false, path: `modules/${m.id}/${r.path}` })) } }),
@@ -85,7 +87,9 @@ async function buildOne(m, version, from, outRoot) {
     await cp(path.join(dir, 'icons'), path.join(out, 'icons'), { recursive: true });
     icons = Object.fromEntries([16, 32, 48, 128].map((s) => [s, `icons/${s}.png`]));
   }
-  await writeFile(path.join(out, 'manifest.json'), JSON.stringify(manifestFor(m, version, icons), null, 2));
+  const hasLocales = existsSync(path.join(dir, '_locales'));
+  if (hasLocales) await cp(path.join(dir, '_locales'), path.join(out, '_locales'), { recursive: true });
+  await writeFile(path.join(out, 'manifest.json'), JSON.stringify(manifestFor(m, version, icons, hasLocales), null, 2));
   return Promise.all(files.map(async (f) => [`${m.id}/${f}`, (await stat(path.join(to, f))).size]));
 }
 

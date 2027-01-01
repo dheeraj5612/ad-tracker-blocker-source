@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "বিজ্ঞাপন ও ট্র্যাকার ব্লকার"
+  },
+  "extDescription": {
+    "message": "বিজ্ঞাপন, ট্র্যাকার, বিজ্ঞাপনের পপ-আপ এবং ম্যালওয়্যার সাইট ব্লক করে, অবশিষ্ট বিজ্ঞাপন বক্স লুকায় এবং ট্র্যাকিং কোড সরিয়ে দেয়। uBlock Origin তালিকা ব্যবহার করে।"
+  },
+  "opt_ads": {
+    "message": "বিজ্ঞাপন ব্লক করুন"
+  },
+  "opt_trackers": {
+    "message": "ট্র্যাকার ব্লক করুন"
+  },
+  "opt_popups": {
+    "message": "বিজ্ঞাপনের পপ-আপ বন্ধ করুন"
+  },
+  "opt_popupPairs": {
+    "message": "নির্দিষ্ট হোস্ট জোড়ার জন্য পপ-আপ খোলা রাখুন, প্রতি লাইনে একটি: portal.example > login.example (সর্বোচ্চ 500)। নেটওয়ার্ক নিয়ম এখনও প্রযোজ্য।"
+  },
+  "opt_badware": {
+    "message": "ম্যালওয়্যার ও প্রতারণার জন্য পরিচিত সাইট ব্লক করুন"
+  },
+  "opt_cosmetic": {
+    "message": "অবশিষ্ট বিজ্ঞাপন বক্স লুকান"
+  },
+  "opt_params": {
+    "message": "ঠিকানা থেকে ট্র্যাকিং প্যারামিটার সরান"
+  },
+  "opt_scriptlets": {
+    "message": "প্রয়োজনীয় সাইটে বিজ্ঞাপন স্ক্রিপ্ট নিষ্ক্রিয় করুন"
+  },
+  "opt_gpc": {
+    "message": "Global Privacy Control পাঠান (পেজ কিছুটা ধীর হয়)"
+  },
+  "opt_blockEmbedded": {
+    "message": "এই ডোমেইনগুলোতে তৃতীয় পক্ষের অনুরোধ ব্লক করুন, সরাসরি ভিজিট নয় (প্রতি লাইনে একটি ডোমেইন, সাবডোমেইনসহ, সর্বোচ্চ 500)"
+  },
+  "opt_quietSites": {
+    "message": "শান্ত সাইট: এই ডোমেইনগুলোর অনুরোধ করা তৃতীয় পক্ষের স্ক্রিপ্ট, ফ্রেম ও পিং ব্লক করুন (প্রতি লাইনে একটি, সাবডোমেইনসহ, সর্বোচ্চ 500)"
+  },
+  "onLabel": {
+    "message": "চালু"
+  },
+  "reloadTab": {
+    "message": "প্রয়োগ করতে ট্যাব পুনরায় লোড করুন"
+  },
+  "presetsAndBackup": {
+    "message": "প্রিসেট ও ব্যাকআপ"
+  },
+  "turnEverythingOn": {
+    "message": "সব চালু করুন"
+  },
+  "restoreDefaults": {
+    "message": "ডিফল্ট ফিরিয়ে আনুন"
+  },
+  "exportSettings": {
+    "message": "সেটিংস এক্সপোর্ট করুন"
+  },
+  "importSettings": {
+    "message": "সেটিংস ইমপোর্ট করুন"
+  },
+  "backupFileLabel": {
+    "message": "সেটিংস ব্যাকআপ ফাইল"
+  },
+  "errActionFailed": {
+    "message": "এটি কাজ করেনি: $1"
+  },
+  "errNoAnswer": {
+    "message": "এক্সটেনশনটি সাড়া দেয়নি"
+  },
+  "remove": {
+    "message": "সরান"
+  },
+  "removeEntry": {
+    "message": "একটি এন্ট্রি সরান"
+  },
+  "errSiteAccessRefused": {
+    "message": "সাইট অ্যাক্সেসের অনুমতি দেওয়া হয়নি, তাই এটি বন্ধ রয়েছে।"
+  },
+  "noSiteAccessWarning": {
+    "message": "চালু আছে, কিন্তু সাইট অ্যাক্সেস ছাড়া এটি কিছু করে না।"
+  },
+  "allowSiteAccess": {
+    "message": "সাইট অ্যাক্সেসের অনুমতি দিন"
+  },
+  "findSetting": {
+    "message": "সেটিং খুঁজুন"
+  },
+  "settingsCount": {
+    "message": "$2টির মধ্যে $1টি সেটিং"
+  },
+  "noMatchingSettings": {
+    "message": "কোনো মিল পাওয়া যায়নি"
+  },
+  "changed": {
+    "message": "পরিবর্তিত"
+  },
+  "excludedSites": {
+    "message": "বাদ দেওয়া সাইট"
+  },
+  "protectionsOn": {
+    "message": "$2টির মধ্যে $1টি সুরক্ষা চালু"
+  },
+  "onForSite": {
+    "message": "$1-এর জন্য চালু"
+  },
+  "usedMs": {
+    "message": "এই পেজে $1 ms ব্যবহৃত হয়েছে"
+  },
+  "errNotBackup": {
+    "message": "ফাইলটি সেটিংস ব্যাকআপ নয়"
+  },
+  "errWrongBackup": {
+    "message": "ফাইলটি এই এক্সটেনশনের ব্যাকআপ নয়"
+  }
+}

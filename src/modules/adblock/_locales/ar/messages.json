@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "مانع الإعلانات وأدوات التتبع"
+  },
+  "extDescription": {
+    "message": "يحظر الإعلانات وأدوات التتبع والنوافذ المنبثقة والمواقع الضارة، ويخفي مربعات الإعلانات المتبقية ويزيل رموز التتبع. يستخدم قوائم uBlock Origin."
+  },
+  "opt_ads": {
+    "message": "حظر الإعلانات"
+  },
+  "opt_trackers": {
+    "message": "حظر أدوات التتبع"
+  },
+  "opt_popups": {
+    "message": "إغلاق النوافذ المنبثقة الإعلانية"
+  },
+  "opt_popupPairs": {
+    "message": "إبقاء النوافذ المنبثقة مفتوحة لأزواج مضيفين محددة، زوج واحد في كل سطر: portal.example > login.example (الحد الأقصى 500). تظل قواعد الشبكة سارية."
+  },
+  "opt_badware": {
+    "message": "حظر المواقع المعروفة بالبرامج الضارة والاحتيال"
+  },
+  "opt_cosmetic": {
+    "message": "إخفاء مربعات الإعلانات المتبقية"
+  },
+  "opt_params": {
+    "message": "إزالة معلمات التتبع من العناوين"
+  },
+  "opt_scriptlets": {
+    "message": "تحييد نصوص الإعلانات في المواقع التي تحتاج ذلك"
+  },
+  "opt_gpc": {
+    "message": "إرسال Global Privacy Control (يجعل الصفحات أبطأ قليلاً)"
+  },
+  "opt_blockEmbedded": {
+    "message": "حظر طلبات الجهات الخارجية إلى هذه النطاقات، وليس الزيارات المباشرة (نطاق واحد لكل سطر، يشمل النطاقات الفرعية، الحد الأقصى 500)"
+  },
+  "opt_quietSites": {
+    "message": "مواقع هادئة: حظر نصوص وإطارات وpings الجهات الخارجية التي تطلبها هذه النطاقات (واحد لكل سطر، يشمل النطاقات الفرعية، الحد الأقصى 500)"
+  },
+  "onLabel": {
+    "message": "مفعل"
+  },
+  "reloadTab": {
+    "message": "أعد تحميل التبويب للتطبيق"
+  },
+  "presetsAndBackup": {
+    "message": "الإعدادات المسبقة والنسخ الاحتياطي"
+  },
+  "turnEverythingOn": {
+    "message": "تفعيل الكل"
+  },
+  "restoreDefaults": {
+    "message": "استعادة الإعدادات الافتراضية"
+  },
+  "exportSettings": {
+    "message": "تصدير الإعدادات"
+  },
+  "importSettings": {
+    "message": "استيراد الإعدادات"
+  },
+  "backupFileLabel": {
+    "message": "ملف النسخ الاحتياطي للإعدادات"
+  },
+  "errActionFailed": {
+    "message": "لم ينجح ذلك: $1"
+  },
+  "errNoAnswer": {
+    "message": "لم تستجب الإضافة"
+  },
+  "remove": {
+    "message": "إزالة"
+  },
+  "removeEntry": {
+    "message": "إزالة إدخال"
+  },
+  "errSiteAccessRefused": {
+    "message": "لم يُسمح بالوصول إلى الموقع، لذا يبقى هذا الخيار متوقفاً."
+  },
+  "noSiteAccessWarning": {
+    "message": "مفعل، لكنه لا يفعل شيئاً بدون الوصول إلى الموقع."
+  },
+  "allowSiteAccess": {
+    "message": "السماح بالوصول إلى الموقع"
+  },
+  "findSetting": {
+    "message": "البحث عن إعداد"
+  },
+  "settingsCount": {
+    "message": "$1 من $2 إعدادات"
+  },
+  "noMatchingSettings": {
+    "message": "لا توجد إعدادات مطابقة"
+  },
+  "changed": {
+    "message": "مُعدّل"
+  },
+  "excludedSites": {
+    "message": "المواقع المستبعدة"
+  },
+  "protectionsOn": {
+    "message": "$1 من $2 حمايات مفعلة"
+  },
+  "onForSite": {
+    "message": "مفعل لـ $1"
+  },
+  "usedMs": {
+    "message": "استُخدم $1 مللي ثانية في هذه الصفحة"
+  },
+  "errNotBackup": {
+    "message": "هذا الملف ليس نسخة احتياطية للإعدادات"
+  },
+  "errWrongBackup": {
+    "message": "هذا الملف ليس نسخة احتياطية لهذه الإضافة"
+  }
+}

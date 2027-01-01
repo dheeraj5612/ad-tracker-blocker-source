@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "広告・トラッカーブロッカー"
+  },
+  "extDescription": {
+    "message": "広告、トラッカー、広告ポップアップ、マルウェアサイトをブロックし、残った広告枠を非表示にして追跡コードを削除します。uBlock Origin のリストを使用します。"
+  },
+  "opt_ads": {
+    "message": "広告をブロック"
+  },
+  "opt_trackers": {
+    "message": "トラッカーをブロック"
+  },
+  "opt_popups": {
+    "message": "広告ポップアップを閉じる"
+  },
+  "opt_popupPairs": {
+    "message": "指定したホストペアのポップアップを開いたままにする（1行に1組）: portal.example > login.example（最大500件）。ネットワークルールは適用されます。"
+  },
+  "opt_badware": {
+    "message": "マルウェアや詐欺で知られるサイトをブロック"
+  },
+  "opt_cosmetic": {
+    "message": "残った広告枠を非表示"
+  },
+  "opt_params": {
+    "message": "URLから追跡パラメータを削除"
+  },
+  "opt_scriptlets": {
+    "message": "必要なサイトで広告スクリプトを無力化"
+  },
+  "opt_gpc": {
+    "message": "Global Privacy Control を送信（ページの表示が少し遅くなります）"
+  },
+  "opt_blockEmbedded": {
+    "message": "これらのドメインへのサードパーティリクエストをブロック（直接訪問は除く、1行に1ドメイン、サブドメインを含む、最大500件）"
+  },
+  "opt_quietSites": {
+    "message": "静かなサイト：これらのドメインが要求するサードパーティのスクリプト、フレーム、ping をブロック（1行に1ドメイン、サブドメインを含む、最大500件）"
+  },
+  "onLabel": {
+    "message": "オン"
+  },
+  "reloadTab": {
+    "message": "タブを再読み込みして適用"
+  },
+  "presetsAndBackup": {
+    "message": "プリセットとバックアップ"
+  },
+  "turnEverythingOn": {
+    "message": "すべてオンにする"
+  },
+  "restoreDefaults": {
+    "message": "デフォルトに戻す"
+  },
+  "exportSettings": {
+    "message": "設定をエクスポート"
+  },
+  "importSettings": {
+    "message": "設定をインポート"
+  },
+  "backupFileLabel": {
+    "message": "設定バックアップファイル"
+  },
+  "errActionFailed": {
+    "message": "実行できませんでした: $1"
+  },
+  "errNoAnswer": {
+    "message": "拡張機能から応答がありませんでした"
+  },
+  "remove": {
+    "message": "削除"
+  },
+  "removeEntry": {
+    "message": "項目を削除"
+  },
+  "errSiteAccessRefused": {
+    "message": "サイトへのアクセスが許可されなかったため、オフのままです。"
+  },
+  "noSiteAccessWarning": {
+    "message": "オンになっていますが、サイトへのアクセス権がないため動作しません。"
+  },
+  "allowSiteAccess": {
+    "message": "サイトへのアクセスを許可"
+  },
+  "findSetting": {
+    "message": "設定を検索"
+  },
+  "settingsCount": {
+    "message": "$2 件中 $1 件の設定"
+  },
+  "noMatchingSettings": {
+    "message": "一致する設定はありません"
+  },
+  "changed": {
+    "message": "変更済み"
+  },
+  "excludedSites": {
+    "message": "除外サイト"
+  },
+  "protectionsOn": {
+    "message": "$2 件中 $1 件の保護がオン"
+  },
+  "onForSite": {
+    "message": "$1 でオン"
+  },
+  "usedMs": {
+    "message": "このページでの使用時間: $1 ms"
+  },
+  "errNotBackup": {
+    "message": "そのファイルは設定バックアップではありません"
+  },
+  "errWrongBackup": {
+    "message": "そのファイルはこの拡張機能のバックアップではありません"
+  }
+}

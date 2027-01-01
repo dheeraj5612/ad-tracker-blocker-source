@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "Advertentie- en trackerblokker"
+  },
+  "extDescription": {
+    "message": "Blokkeert advertenties, trackers, pop-ups en schadelijke sites, verbergt overgebleven advertentievakken en verwijdert trackingcodes. Gebruikt de uBlock Origin-lijsten."
+  },
+  "opt_ads": {
+    "message": "Advertenties blokkeren"
+  },
+  "opt_trackers": {
+    "message": "Trackers blokkeren"
+  },
+  "opt_popups": {
+    "message": "Advertentie-pop-ups sluiten"
+  },
+  "opt_popupPairs": {
+    "message": "Pop-ups openhouden voor exacte hostparen, één per regel: portal.example > login.example (max. 500). Netwerkregels blijven gelden."
+  },
+  "opt_badware": {
+    "message": "Sites blokkeren die bekendstaan om malware en oplichting"
+  },
+  "opt_cosmetic": {
+    "message": "Overgebleven advertentievakken verbergen"
+  },
+  "opt_params": {
+    "message": "Trackingparameters uit adressen verwijderen"
+  },
+  "opt_scriptlets": {
+    "message": "Advertentiescripts neutraliseren op sites die dat nodig hebben"
+  },
+  "opt_gpc": {
+    "message": "Global Privacy Control verzenden (maakt pagina's iets trager)"
+  },
+  "opt_blockEmbedded": {
+    "message": "Verzoeken van derden naar deze domeinen blokkeren, geen directe bezoeken (één domein per regel, incl. subdomeinen, max. 500)"
+  },
+  "opt_quietSites": {
+    "message": "Stille sites: scripts, frames en pings van derden blokkeren die door deze domeinen worden aangevraagd (één per regel, incl. subdomeinen, max. 500)"
+  },
+  "onLabel": {
+    "message": "Aan"
+  },
+  "reloadTab": {
+    "message": "Tabblad vernieuwen om toe te passen"
+  },
+  "presetsAndBackup": {
+    "message": "Voorinstellingen en back-up"
+  },
+  "turnEverythingOn": {
+    "message": "Alles inschakelen"
+  },
+  "restoreDefaults": {
+    "message": "Standaard herstellen"
+  },
+  "exportSettings": {
+    "message": "Instellingen exporteren"
+  },
+  "importSettings": {
+    "message": "Instellingen importeren"
+  },
+  "backupFileLabel": {
+    "message": "Back-upbestand voor instellingen"
+  },
+  "errActionFailed": {
+    "message": "Dat lukte niet: $1"
+  },
+  "errNoAnswer": {
+    "message": "de extensie reageerde niet"
+  },
+  "remove": {
+    "message": "Verwijderen"
+  },
+  "removeEntry": {
+    "message": "Item verwijderen"
+  },
+  "errSiteAccessRefused": {
+    "message": "Sitetoegang is niet toegestaan, dus dit blijft uit."
+  },
+  "noSiteAccessWarning": {
+    "message": "Aan, maar zonder sitetoegang doet het niets."
+  },
+  "allowSiteAccess": {
+    "message": "Sitetoegang toestaan"
+  },
+  "findSetting": {
+    "message": "Een instelling zoeken"
+  },
+  "settingsCount": {
+    "message": "$1 van $2 instellingen"
+  },
+  "noMatchingSettings": {
+    "message": "Geen overeenkomende instellingen"
+  },
+  "changed": {
+    "message": "Gewijzigd"
+  },
+  "excludedSites": {
+    "message": "Uitgesloten sites"
+  },
+  "protectionsOn": {
+    "message": "$1 van $2 beveiligingen aan"
+  },
+  "onForSite": {
+    "message": "Aan voor $1"
+  },
+  "usedMs": {
+    "message": "$1 ms gebruikt op deze pagina"
+  },
+  "errNotBackup": {
+    "message": "dat bestand is geen back-up van instellingen"
+  },
+  "errWrongBackup": {
+    "message": "dat bestand is geen back-up voor deze extensie"
+  }
+}

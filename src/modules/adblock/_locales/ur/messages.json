@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "اشتہار اور ٹریکر بلاکر"
+  },
+  "extDescription": {
+    "message": "اشتہارات، ٹریکرز، اشتہاری پاپ اپس اور نقصان دہ سائٹس کو بلاک کرتا ہے، بچے ہوئے اشتہاری باکس چھپاتا ہے اور ٹریکنگ کوڈ ہٹاتا ہے۔ uBlock Origin فہرستیں استعمال کرتا ہے۔"
+  },
+  "opt_ads": {
+    "message": "اشتہارات بلاک کریں"
+  },
+  "opt_trackers": {
+    "message": "ٹریکرز بلاک کریں"
+  },
+  "opt_popups": {
+    "message": "اشتہاری پاپ اپس بند کریں"
+  },
+  "opt_popupPairs": {
+    "message": "مخصوص ہوسٹ جوڑوں کے لیے پاپ اپس کھلے رکھیں، فی سطر ایک: portal.example > login.example (زیادہ سے زیادہ 500)۔ نیٹ ورک قوانین پھر بھی لاگو ہوں گے۔"
+  },
+  "opt_badware": {
+    "message": "میلویئر اور دھوکہ دہی کے لیے مشہور سائٹس بلاک کریں"
+  },
+  "opt_cosmetic": {
+    "message": "بچے ہوئے اشتہاری باکس چھپائیں"
+  },
+  "opt_params": {
+    "message": "پتوں سے ٹریکنگ پیرامیٹرز ہٹائیں"
+  },
+  "opt_scriptlets": {
+    "message": "ضرورت والی سائٹس پر اشتہاری اسکرپٹس کو بے اثر کریں"
+  },
+  "opt_gpc": {
+    "message": "Global Privacy Control بھیجیں (صفحات کو تھوڑا سست کرتا ہے)"
+  },
+  "opt_blockEmbedded": {
+    "message": "ان ڈومینز پر تیسرے فریق کی درخواستیں بلاک کریں، براہ راست وزٹ نہیں (فی سطر ایک ڈومین، سب ڈومینز سمیت، زیادہ سے زیادہ 500)"
+  },
+  "opt_quietSites": {
+    "message": "خاموش سائٹس: ان ڈومینز کے ذریعے درخواست کردہ تیسرے فریق کی اسکرپٹس، فریمز اور پنگز بلاک کریں (فی سطر ایک، سب ڈومینز سمیت، زیادہ سے زیادہ 500)"
+  },
+  "onLabel": {
+    "message": "آن"
+  },
+  "reloadTab": {
+    "message": "لاگو کرنے کے لیے ٹیب دوبارہ لوڈ کریں"
+  },
+  "presetsAndBackup": {
+    "message": "پری سیٹس اور بیک اپ"
+  },
+  "turnEverythingOn": {
+    "message": "سب آن کریں"
+  },
+  "restoreDefaults": {
+    "message": "ڈیفالٹ بحال کریں"
+  },
+  "exportSettings": {
+    "message": "سیٹنگز ایکسپورٹ کریں"
+  },
+  "importSettings": {
+    "message": "سیٹنگز امپورٹ کریں"
+  },
+  "backupFileLabel": {
+    "message": "سیٹنگز بیک اپ فائل"
+  },
+  "errActionFailed": {
+    "message": "یہ کام نہیں کیا: $1"
+  },
+  "errNoAnswer": {
+    "message": "ایکسٹینشن نے جواب نہیں دیا"
+  },
+  "remove": {
+    "message": "ہٹائیں"
+  },
+  "removeEntry": {
+    "message": "ایک اندراج ہٹائیں"
+  },
+  "errSiteAccessRefused": {
+    "message": "سائٹ تک رسائی کی اجازت نہیں ملی، اس لیے یہ بند رہتا ہے۔"
+  },
+  "noSiteAccessWarning": {
+    "message": "آن ہے، لیکن سائٹ تک رسائی کے بغیر یہ کچھ نہیں کرتا۔"
+  },
+  "allowSiteAccess": {
+    "message": "سائٹ تک رسائی کی اجازت دیں"
+  },
+  "findSetting": {
+    "message": "سیٹنگ تلاش کریں"
+  },
+  "settingsCount": {
+    "message": "$2 میں سے $1 سیٹنگز"
+  },
+  "noMatchingSettings": {
+    "message": "کوئی مماثل سیٹنگ نہیں"
+  },
+  "changed": {
+    "message": "تبدیل شدہ"
+  },
+  "excludedSites": {
+    "message": "مستثنیٰ سائٹس"
+  },
+  "protectionsOn": {
+    "message": "$2 میں سے $1 حفاظتی فیچر آن"
+  },
+  "onForSite": {
+    "message": "$1 کے لیے آن"
+  },
+  "usedMs": {
+    "message": "اس صفحے پر $1 ms استعمال ہوا"
+  },
+  "errNotBackup": {
+    "message": "وہ فائل سیٹنگز بیک اپ نہیں ہے"
+  },
+  "errWrongBackup": {
+    "message": "وہ فائل اس ایکسٹینشن کا بیک اپ نہیں ہے"
+  }
+}
